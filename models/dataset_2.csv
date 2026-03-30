@@ -1,0 +1,951 @@
+id,complaint_text,priority,category
+1,when will corridor lights be fixed on 2nd floor,low,electrical
+2,external lights near clubhouse not working since diwali,low,electrical
+3,non resident vehicle in basement parking since 2 days,high,parking
+4,concrete spalling from overhead beam in corridor,high,civil_structural
+5,common washroom tiles need scrubbing,low,cleaning_waste
+6,treadmill belt slipping in gym,low,amenities
+7,Ceiling plaster fell in my flat nearly hit someone,high,civil_structural
+8,Electric shock received near the common area socket,high,electrical
+9,Drain overflowing on ground floor spreading everywhere,high,sewage_drainage
+10,sewage overflow near gym entrance health hazard,high,sewage_drainage
+11,slow drainage in common wash area,low,sewage_drainage
+12,lift stops with jerk at every floor uncomfortable,high,lift_elevator
+13,broken railing on staircase dangerous please fix,high,civil_structural
+14,Wall seepage staining the corridor wall,low,civil_structural
+15,terrace area dirty leaves and debris accumulated,low,cleaning_waste
+16,Large crack appeared on the outer wall of block A,high,civil_structural
+17,parking gate remote not working properly,low,parking
+18,Speed breaker in parking area damaged,low,parking
+19,garbage truck not coming on time daily,low,cleaning_waste
+20,slight smell in basement near drain not severe,low,sewage_drainage
+21,stray cats creating nuisance near entrance,low,other_general
+22,light in staircase keeps blinking,low,electrical
+23,minor smell from drainage channel near garden,low,sewage_drainage
+24,water supply late by 30 mins daily,low,water_plumbing
+25,Shock hazard near lift lobby switchboard,high,electrical
+26,cycling track has potholes needs repair,low,amenities
+27,suggestion to add drainage in low lying area near gate,low,sewage_drainage
+28,drain near gate slightly blocked by debris,low,sewage_drainage
+29,lift not responding to ground floor button,high,lift_elevator
+30,Main water line burst near gate water everywhere,high,water_plumbing
+31,intermittent water supply 3rd floor,low,water_plumbing
+32,"Short circuit in flat 204, burning smell from wires",high,electrical
+33,"Wires sparking near the meter room, very urgent",high,electrical
+34,suggestion: fix the dripping taps to save water,low,water_plumbing
+35,lift fan not working suffocating inside,high,lift_elevator
+36,suggestion to add more seating near pool,low,amenities
+37,glass pieces on floor near entrance not swept,low,cleaning_waste
+38,suggestion to repaint corridors they look old,low,civil_structural
+39,Management not responding to my previous complaints,low,other_general
+40,drain outside block A needs cleaning,low,sewage_drainage
+41,mild odor near drainage pit outside building,low,sewage_drainage
+42,Voltage fluctuations damaging my appliances,high,electrical
+43,Flooding in ground floor flat due to broken pipe,high,water_plumbing
+44,table tennis table damaged needs repair,low,amenities
+45,window not closing fully needs adjustment,low,civil_structural
+46,corridor mat dirty and smelling needs replacement,low,cleaning_waste
+47,Broken concrete chunk fell from ceiling in corridor,high,civil_structural
+48,lift dropping 2 floors suddenly very dangerous,high,lift_elevator
+49,Tap in common washroom is dripping constantly,low,water_plumbing
+50,vehicles double parked on weekends minor issue,low,parking
+51,lift button panel unresponsive cant use lift,high,lift_elevator
+52,water tank supply timing inconsistent,low,water_plumbing
+53,bulk garbage dumped outside block B by movers,low,cleaning_waste
+54,gym locker broken needs fixing,low,amenities
+55,meter box sparking loudly outside flat 301,high,electrical
+56,intercom power supply intermittent issue,low,electrical
+57,big crack appeared overnight on corridor wall urgent,high,civil_structural
+58,suggestion for better waste segregation awareness,low,cleaning_waste
+59,Suggestion to have a residents meeting this month,low,other_general
+60,gym dumbbell set incomplete missing weights,low,amenities
+61,cold water pipe outside making noise,low,water_plumbing
+62,chunk of wall fell outside flat 204 very dangerous,high,civil_structural
+63,when will parking stickers be reissued,low,parking
+64,oil stains in parking from leaking vehicles,low,parking
+65,Drain in corridor is slow to clear after rain,low,sewage_drainage
+66,Noisy construction work starting very early morning,low,other_general
+67,sewage smell entering flats on floor 1 and 2,high,sewage_drainage
+68,Lift stuck between floors with residents inside urgent,high,lift_elevator
+69,Bathroom tiles cracked in flat 105,low,civil_structural
+70,elevator making burning smell inside urgent,high,lift_elevator
+71,when will drainage maintenance be done this season,low,sewage_drainage
+72,water tastes different lately any maintenance done,low,water_plumbing
+73,water tank overflow flooding the terrace,high,water_plumbing
+74,bins outside block overflowing please empty,low,cleaning_waste
+75,main sewage line choked overflow in basement urgent,high,sewage_drainage
+76,lift control panel buttons sticking,high,lift_elevator
+77,suggestion to place more dustbins near entrance,low,cleaning_waste
+78,clubhouse chairs broken during last event,low,amenities
+79,suggestion for yoga classes in clubhouse,low,amenities
+80,common notice board information outdated,low,other_general
+81,lift rope making noise about to snap very scary,high,lift_elevator
+82,garbage not collected today again same issue,low,cleaning_waste
+83,parking gate sensor sometimes misses vehicles,low,parking
+84,Waste dumped near garden area by unknown residents,low,cleaning_waste
+85,no water for cooking or drinking since 2 days,high,water_plumbing
+86,basement drain smells slightly in summer,low,sewage_drainage
+87,Gym weights missing someone took them,low,amenities
+88,when will annual structural inspection be done,low,civil_structural
+89,unknown car in my allotted slot number 42 since morning,high,parking
+90,minor drip from bathroom tap not urgent,low,water_plumbing
+91,Housekeeping staff not cleaning staircase regularly,low,cleaning_waste
+92,Play area swing broken needs replacement,low,amenities
+93,guest car blocking emergency exit lane urgent,high,parking
+94,Garbage not collected from our block since 2 days,low,cleaning_waste
+95,suggestion: install motion sensor lights in staircase,low,electrical
+96,visitor vehicle in my parking again third time this week,high,parking
+97,CCTV inside lift not working security concern,high,lift_elevator
+98,staircase railing dusty needs wiping,low,cleaning_waste
+99,when will the electrician visit for routine checkup,low,electrical
+100,kitchen cupboard door not closing properly,low,civil_structural
+101,Water pooling near drainage area after heavy rain,low,sewage_drainage
+102,water supply pressure drops in afternoon,low,water_plumbing
+103,security not checking visitor ID at gate,low,other_general
+104,small leak from pipe joint under sink not urgent,low,water_plumbing
+105,Staircase lights keep turning off automatically,low,electrical
+106,toilet door hinge stiff needs oiling or replacement,low,civil_structural
+107,suggestion to upgrade common area flooring tiles,low,civil_structural
+108,flooding in basement due to pipe failure,high,water_plumbing
+109,grout between tiles wearing out in bathroom,low,civil_structural
+110,lift completely stopped working tower A urgent,high,lift_elevator
+111,Garbage bins near gate overflowing with waste,low,cleaning_waste
+112,timer light in basement going off too early,low,electrical
+113,"No power in 3 flats since yesterday, urgent please",high,electrical
+114,suggestion for composting facility for wet waste,low,cleaning_waste
+115,when is garbage collection scheduled this week,low,cleaning_waste
+116,suggestion to install water dispenser in gym,low,amenities
+117,pipe burst near sump flooding parking area,high,water_plumbing
+118,One streetlight near gate 2 is out,low,electrical
+119,no water outage whole day pls resolve high priority,high,water_plumbing
+120,door lock broken in flat 301 needs replacement,low,civil_structural
+121,staircase step cracked and broken dangerous for residents,high,civil_structural
+122,when will deep cleaning of corridors be done,low,cleaning_waste
+123,when is the next pool cleaning scheduled,low,amenities
+124,guest parking always full during weekends,low,parking
+125,suggestion to put no littering signs in garden,low,cleaning_waste
+126,Lift interior dirty needs cleaning urgently,low,cleaning_waste
+127,Water pressure very low in morning hours,low,water_plumbing
+128,Gym treadmill not working since last week,low,amenities
+129,lift panel showing error code E4 not moving,high,lift_elevator
+130,whole floor no electricity since 8pm yesterday,high,electrical
+131,my car boxed in by two unknown vehicles cant move,high,parking
+132,suggestion to have dedicated waste collection timing,low,cleaning_waste
+133,suggestion to add CCTV in parking area,low,parking
+134,garbage area behind block stinking needs attention,low,cleaning_waste
+135,Cabinet shelf broken in my flat needs replacement,low,civil_structural
+136,water stagnation near drain after rain,low,sewage_drainage
+137,suggestion to add more gym equipment,low,amenities
+138,water pooling outside my flat after rain drainage issue,low,sewage_drainage
+139,Pieces of plaster falling from roof onto walkway,high,civil_structural
+140,Burning smell from distribution box near parking,high,electrical
+141,Pipe burst in basement flooding the entire area,high,water_plumbing
+142,zero water supply tower A for past 36 hours,high,water_plumbing
+143,balcony slab has visible crack urgent safety concern,high,civil_structural
+144,can someone check the loose wiring in the lobby,low,electrical
+145,can drains be jetted before monsoon season,low,sewage_drainage
+146,Lift emergency alarm not working safety concern,high,lift_elevator
+147,Vehicles parked haphazardly during events,low,parking
+148,Gym mirror cracked needs replacement,low,amenities
+149,someone trapped in lift press emergency not working,high,lift_elevator
+150,heavy leaking from kitchen pipe water everywhere,high,water_plumbing
+151,when will water softener be serviced,low,water_plumbing
+152,suggestion to add more visitor parking slots,low,parking
+153,shower head clogged water not flowing well,low,water_plumbing
+154,drain cover cracked needs replacement not urgent,low,sewage_drainage
+155,Broken cupboard in flat needs repair,low,civil_structural
+156,common area dusty after renovation work nearby,low,cleaning_waste
+157,broken letterbox in lobby needs fixing,low,civil_structural
+158,housekeeping staff not reporting on time,low,cleaning_waste
+159,terrace waterproofing peeling suggestion to redo,low,civil_structural
+160,badminton court lighting dim needs upgrade,low,amenities
+161,power backup not kicking in during minor cuts,low,electrical
+162,lift emergency button jammed cannot press,high,lift_elevator
+163,lift door sensor not working closing on people,high,lift_elevator
+164,lift door gap too wide fingers could get stuck,high,lift_elevator
+165,hairline crack on external wall just cosmetic,low,civil_structural
+166,festival decorations still up from last month remove them,low,other_general
+167,minor damp patch on wall in flat 201,low,civil_structural
+168,suggestion to have dedicated courier collection area,low,other_general
+169,Sewage backed up in ground floor flats smell unbearable,high,sewage_drainage
+170,fire alarm triggered due to electrical short near gym,high,electrical
+171,crack in roof slab of terrace floor getting bigger,high,civil_structural
+172,blocked main drain sewage overflowing outside block,high,sewage_drainage
+173,main door frame slightly misaligned,low,civil_structural
+174,EV charging point in parking not working,low,parking
+175,Outsider vehicle in resident parking area all night,high,parking
+176,bin near block C always overflowing,low,cleaning_waste
+177,when will society rules booklet be updated,low,other_general
+178,water bill discrepancy in my flat statement,low,other_general
+179,balcony tile slightly raised needs attention,low,civil_structural
+180,lift door rubber seal damaged closing improperly,high,lift_elevator
+181,lift doors opening while still moving dangerous,high,lift_elevator
+182,Light in parking area has been fused for 3 days,low,electrical
+183,two wheelers blocking ramp access in basement,high,parking
+184,water cooler in lobby leaking slightly,low,water_plumbing
+185,Common area dustbins full and not emptied,low,cleaning_waste
+186,Socket in the lobby appears to be loose,low,electrical
+187,kids play area gate latch broken,low,amenities
+188,Broken concrete falling from building facade urgent,high,civil_structural
+189,lift taking 10 mins to arrive very slow,high,lift_elevator
+190,Intercom system not working for several flats,low,other_general
+191,garbage bags kept outside flats not in bins,low,cleaning_waste
+192,intercom in lift dead cant call for help,high,lift_elevator
+193,suggestion to install water meter per flat,low,water_plumbing
+194,clubhouse booking system not working online,low,amenities
+195,faucet handle loose in common washroom,low,water_plumbing
+196,lift floor indicator not showing correct floor,high,lift_elevator
+197,Crack in staircase wall getting wider every day,high,civil_structural
+198,wardrobe door hinge broken needs fixing,low,civil_structural
+199,sauna not heating properly needs maintenance,low,amenities
+200,suggestion to add more plug points in common room,low,electrical
+201,valve in common area difficult to turn,low,water_plumbing
+202,can we extend parking hours on weekends,low,parking
+203,paint chipping in staircase not urgent,low,civil_structural
+204,Heavy leakage from overhead tank flooding terrace,high,water_plumbing
+205,drainage blocked water and waste overflowing,high,sewage_drainage
+206,drain in parking area slow to clear,low,sewage_drainage
+207,water logging near drain after rain minor issue,low,sewage_drainage
+208,staircase handrail not wiped in long time,low,cleaning_waste
+209,theatre projector bulb needs replacement,low,amenities
+210,staircase window sill covered in dust,low,cleaning_waste
+211,recycling bins missing on floor 4,low,cleaning_waste
+212,sewage pipe burst near sump area very urgent help,high,sewage_drainage
+213,Suggestion to improve the complaint portal response time,low,other_general
+214,Badminton court net torn needs replacement,low,amenities
+215,No water at all in our flat since 3 days very urgent,high,water_plumbing
+216,Slight smell near the drainage grate outside block B,low,sewage_drainage
+217,Corridor on floor 5 smells bad needs mopping,low,cleaning_waste
+218,housekeeping schedule not being followed,low,cleaning_waste
+219,Voltage fluctuation tripped all appliances last night,high,electrical
+220,sparks coming out of socket in corridor very scary,high,electrical
+221,lobby not cleaned this morning,low,cleaning_waste
+222,when will society AGM be held this year,low,other_general
+223,gym AC not cooling sufficiently,low,amenities
+224,play area see-saw broken needs repair,low,amenities
+225,got shock from light switch in bathroom pls help urgent,high,electrical
+226,vehicle without sticker parked in resident area,high,parking
+227,bike parking area overcrowded needs expansion,low,parking
+228,no response to my email sent 5 days ago,low,other_general
+229,when will parking slot numbers be repainted,low,parking
+230,when will the drains be cleaned before monsoon,low,sewage_drainage
+231,Parking area light not working at night,low,parking
+232,parking area map outdated needs revision,low,parking
+233,water appears yellowish sometimes in evening,low,water_plumbing
+234,suggestion to extend gym timings,low,amenities
+235,lift hydraulic noise very loud residents complaining,high,lift_elevator
+236,lift inspection overdue per last notice on board,high,lift_elevator
+237,Corridor light on floor 5 not working,low,electrical
+238,terrible sewage smell whole building please urgent,high,sewage_drainage
+239,Bathroom drain slow in common washroom on floor 2,low,sewage_drainage
+240,suggestion to increase housekeeping frequency,low,cleaning_waste
+241,lift power backup not working during outage stuck inside,high,lift_elevator
+242,can the water supply timing be extended by 30 mins,low,water_plumbing
+243,gym exhaust fan not working bad smell,low,amenities
+244,concrete piece fell from 5th floor balcony dangerous,high,civil_structural
+245,pipe making hammering sound when water turned on,low,water_plumbing
+246,lift auto door not working must hold button,high,lift_elevator
+247,broken concrete near entrance gate fell on car,high,civil_structural
+248,Lift door closing too fast hit elderly resident,high,lift_elevator
+249,lift overload sensor not working too many people inside,high,lift_elevator
+250,Elevator door not closing properly safety hazard,high,lift_elevator
+251,emergency phone in lift not working,high,lift_elevator
+252,clubhouse sound system not working,low,amenities
+253,dustbins near gym full and smelling,low,cleaning_waste
+254,old uncle stuck in lift for 20 mins nobody responding,high,lift_elevator
+255,improper waste disposal by flat 502 residents,low,cleaning_waste
+256,parking lot flooding slightly after rain,low,parking
+257,pool pump making noise maintenance needed,low,amenities
+258,low pressure every morning in our flat,low,water_plumbing
+259,wet floor in lobby no sign placed slipping hazard,low,cleaning_waste
+260,entire building no water supply please help urgent,high,water_plumbing
+261,pipe burst in my bathroom wall water non stop,high,water_plumbing
+262,mosquito breeding in common area stagnant water,low,other_general
+263,bird droppings on corridor floor needs cleaning,low,cleaning_waste
+264,the light timer in basement parking needs adjustment,low,electrical
+265,Lift stopping between floors daily safety risk,high,lift_elevator
+266,ground floor flat flooded with sewage water,high,sewage_drainage
+267,The garden lights are not switching on at night,low,electrical
+268,manhole cover broken sewage smell all around,high,sewage_drainage
+269,corridor drain slow only during heavy rain,low,sewage_drainage
+270,parking pillar reflector broken needs replacement,low,parking
+271,No parking sign missing near gate 2,low,parking
+272,Fire from electrical panel on ground floor corridor,high,electrical
+273,basement parking dirty oil stains on floor,low,cleaning_waste
+274,Major crack in load bearing wall flat 301 urgent,high,civil_structural
+275,Total power outage in Block B since last night,high,electrical
+276,Visitor car blocking my personal parking since morning,high,parking
+277,outsider bike parked in my slot please tow it,high,parking
+278,Slow water pressure in shower during peak hours,low,water_plumbing
+279,Small hairline crack in internal wall not structural,low,civil_structural
+280,kids playing with lift buttons now stuck,high,lift_elevator
+281,Stray dogs entering the campus needs attention,low,other_general
+282,outsider car in slot 17 my allotted space please help,high,parking
+283,stormwater drain partially blocked by leaves,low,sewage_drainage
+284,No water supply in entire block since yesterday morning,high,water_plumbing
+285,when will drain cleaning be scheduled in corridors,low,cleaning_waste
+286,low pressure shower issue flat 405,low,water_plumbing
+287,lift interior smells bad needs cleaning,low,cleaning_waste
+288,Clubhouse AC not working during hot weather,low,amenities
+289,Got an electric shock from the plug point in my kitchen,high,electrical
+290,Lift making loud grinding noise could fail anytime,high,lift_elevator
+291,Water comes with rust color sometimes in morning,low,water_plumbing
+292,Lobby floor very dirty footprints everywhere,low,cleaning_waste
+293,lift inspection certificate expired safety concern urgent,high,lift_elevator
+294,suggestion to have emergency contact list on notice board,low,other_general
+295,lift not stopping at floor 7 skipping it,high,lift_elevator
+296,when will pool membership be renewed,low,amenities
+297,lift cabin light not working dark inside,high,lift_elevator
+298,Burst pipe on floor 3 water gushing out urgently,high,water_plumbing
+299,Complete blackout in the entire building since 6am,high,electrical
+300,ambulance route in parking blocked by unknown vehicle,high,parking
+301,blocked stormwater drain flooding entrance during rain,high,sewage_drainage
+302,Unknown vehicle parked in my allotted parking space,high,parking
+303,housekeeping not done on weekends please fix schedule,low,cleaning_waste
+304,bathroom tiles loose not broken yet,low,civil_structural
+305,minor crack in bedroom wall just cosmetic,low,civil_structural
+306,Fan in the lobby running very slow,low,electrical
+307,can we have reserved spots for differently abled,low,parking
+308,emergency lighting in lift not working,high,lift_elevator
+309,lift shaft has water leaking in during rain,high,lift_elevator
+310,Hot water supply delayed by more than an hour,low,water_plumbing
+311,Heavy water leaking from ceiling into my flat,high,water_plumbing
+312,The common area fan on floor 2 is not working,low,electrical
+313,light switches feel warm to touch in corridor,low,electrical
+314,pest droppings in corridor needs cleaning and pest control,low,cleaning_waste
+315,cobwebs in staircase area need cleaning,low,cleaning_waste
+316,main supply pipe cracked water seeping into walls,high,water_plumbing
+317,play area sand needs replacement unhygienic,low,amenities
+318,hydraulic lift leaking fluid below shaft,high,lift_elevator
+319,shelf in common storage area broken,low,civil_structural
+320,parking boom barrier slow to respond,low,parking
+321,Staircase has not been mopped this week,low,cleaning_waste
+322,speed bump near parking entry too high damages cars,low,parking
+323,Drain cover missing near parking area,low,sewage_drainage
+324,Someone blocked my car in parking cant leave for work,high,parking
+325,Security guard rude to residents please address,low,other_general
+326,drain overflow kitchen waste backing up,high,sewage_drainage
+327,delivery boys entering building without permission,low,other_general
+328,lift vibrating heavily on every floor stop,high,lift_elevator
+329,water leaking through ceiling damaging furniture,high,water_plumbing
+330,someone dumped construction waste near parking,low,cleaning_waste
+331,Pool changing room light not working,low,amenities
+332,small seepage mark on ceiling after heavy rain,low,civil_structural
+333,common area garden not maintained dry leaves everywhere,low,cleaning_waste
+334,when will pool be reopened after maintenance,low,amenities
+335,pool water heater not working in winter,low,amenities
+336,Parking lines faded need repainting,low,parking
+337,Sewage overflow in basement very urgent foul smell,high,sewage_drainage
+338,Common bathroom light not working on floor 1,low,electrical
+339,mild smell from drain outside block C not urgent,low,sewage_drainage
+340,external paint fading suggestion to repaint,low,civil_structural
+341,water takes time to drain from rooftop after rain,low,sewage_drainage
+342,noise from neighbor flat during night hours,low,other_general
+343,sewage coming out of floor drain in bathroom,high,sewage_drainage
+344,Switch board cover broken in 4th floor corridor,low,electrical
+345,Concrete slab cracking near terrace edge dangerous,high,civil_structural
+346,mirror inside lift broken sharp edges dangerous,high,lift_elevator
+347,unknown vehicle blocking gate entry urgent,high,parking
+348,contractor workers behaving inappropriately with residents,low,other_general
+349,drain in common area takes long to empty,low,sewage_drainage
+350,Elevator dropping suddenly while in use very scary,high,lift_elevator
+351,corridor floor sticky needs proper mopping,low,cleaning_waste
+352,When will the annual maintenance charges be revised,low,other_general
+353,frequent power cuts affecting work from home residents,low,other_general
+354,My parking slot occupied by unknown car since yesterday,high,parking
+355,when does hot water supply start in morning,low,water_plumbing
+356,Person trapped in lift emergency please respond,high,lift_elevator
+357,suggestion to paint directional arrows in parking,low,parking
+358,parking light gone again same issue last month,low,electrical
+359,pool not cleaned this week water turning green,low,amenities
+360,gym floor mat torn needs replacement,low,amenities
+361,No response from helpdesk for 3 days,low,other_general
+362,slow drain in staircase area after rain,low,sewage_drainage
+363,when will squash court be repaired,low,amenities
+364,minor seepage from bathroom wall not urgent,low,water_plumbing
+365,outer wall plaster falling on people walking below,high,civil_structural
+366,Paint peeling off corridor walls on floor 3,low,civil_structural
+367,tap dripping in lobby washroom wasting water,low,water_plumbing
+368,Door hinge loose in common washroom,low,civil_structural
+369,Pool area tiles slippery no signage placed,low,amenities
+370,littering in garden area by residents please address,low,cleaning_waste
+371,lift cabin floor loose rattling when moving,high,lift_elevator
+372,lift suddenly went to basement then stopped,high,lift_elevator
+373,reading light in library area has stopped working,low,electrical
+374,pest infestation in common area needs treatment,low,other_general
+375,lift making clicking sound every floor,high,lift_elevator
+376,small puddle forming near drain after rain,low,sewage_drainage
+377,drain overflowing near entrance very unhygienic urgent,high,sewage_drainage
+378,tennis court surface cracked needs repair,low,amenities
+379,One tubelight in corridor flickering constantly,low,electrical
+380,socket cover missing near mailboxes,low,electrical
+381,clubhouse kitchen equipment not working,low,amenities
+382,slight discoloration in water supply morning time,low,water_plumbing
+383,Guest parking area not clearly marked,low,parking
+384,Window latch broken in flat 203,low,civil_structural
+385,suggestion to have visitor parking register,low,parking
+386,Swimming pool water looks cloudy needs treatment,low,amenities
+387,drain in terrace area slightly slow,low,sewage_drainage
+388,my slot occupied again requesting strict action,high,parking
+389,tube light replacement needed in flat corridor B,low,electrical
+390,window frame damaged needs repair in flat 402,low,civil_structural
+391,water completely stopped in tower 2 since this morning,high,water_plumbing
+392,Non resident car in my designated parking urgent,high,parking
+393,common washroom not cleaned today,low,cleaning_waste
+394,Both lifts in tower B out of service urgent,high,lift_elevator
+395,Street light outside block C not working for a week,low,electrical
+396,Minor smell from drain in basement parking,low,sewage_drainage
+397,parking area needs better lighting minor issue,low,parking
+398,major crack in building exterior wall needs inspection,high,civil_structural
+399,structural crack near main entrance pillar urgent,high,civil_structural
+400,corridor light switch broken cant turn off,low,electrical
+401,seepage stain on bedroom wall after rain,low,civil_structural
+402,suggestion to hold community festival this year,low,other_general
+403,suggestion to have resident welfare committee meeting,low,other_general
+404,wall crack in basement structural concern urgent,high,civil_structural
+405,lift speed too fast sudden stops uncomfortable,high,lift_elevator
+406,Foul smell from sewage spreading across entire block,high,sewage_drainage
+407,Minor leak under the kitchen sink in flat 102,low,water_plumbing
+408,lift not available for shifting heavy items,high,lift_elevator
+409,ceiling crack in parking area concrete loose,high,civil_structural
+410,suggestion to install CCTV at all entry points,low,other_general
+411,pool depth markers faded needs repainting,low,amenities
+412,The garden tap is dripping and wasting water,low,water_plumbing
+413,lift not leveling with floor tripping hazard,high,lift_elevator
+414,Fire sparked from the main switchboard on floor 3,high,electrical
+415,lift certificate not renewed and AMC expired,high,lift_elevator
+416,suggestion to put covers on open drains near garden,low,sewage_drainage
+417,parking area uneven floor needs repair,low,parking
+418,wet waste mixing with dry waste in common bins,low,cleaning_waste
+419,Manhole overflowing near children play area urgent,high,sewage_drainage
+420,broken step at entrance porch cosmetic but needs fix,low,civil_structural
+421,suggestion to have an app for complaint tracking,low,other_general
+422,gym cycle pedal loose needs tightening,low,amenities
+423,kids play area slide has crack needs check,low,amenities
+424,Lift not working since morning all residents affected,high,lift_elevator
+425,water supply stops at exactly 9am daily,low,water_plumbing
+426,resident from another block using my slot daily,high,parking
+427,Exposed live wire hanging in staircase area,high,electrical
+428,suggestion to have parking allocation app,low,parking
+429,food waste dumped near stairs by someone,low,cleaning_waste
+430,foul smell from drain spreading to multiple floors,high,sewage_drainage
+431,Sewage water coming into flat from bathroom drain,high,sewage_drainage
+432,one of the floodlights near gate is broken,low,electrical
+433,Frequent voltage spikes burning out our electronics,high,electrical
+434,Total outage block A no power since morning,high,electrical
+435,Corridor on floor 3 has not been swept for 3 days,low,cleaning_waste
+436,no shade in open parking area suggestion to add,low,parking
+437,garden lamp post light bulb fused,low,electrical
+438,my parking blocked by delivery van cant move my car,high,parking
+439,pet owners not cleaning after pets in common area,low,other_general
+440,suggestion to add outdoor gym equipment,low,amenities
+441,the exhaust fan in common washroom not working,low,electrical
+442,lift shaking badly during operation unsafe,high,lift_elevator
+443,burst pipe corridor 4th floor water flowing down stairs,high,water_plumbing
+444,Overflow from drainage flooding the corridor,high,sewage_drainage
+445,overflow from septic tank near parking very bad smell,high,sewage_drainage
+446,drain grate near entrance is clogged with leaves,low,sewage_drainage
+447,lift out of order since yesterday elderly residents affected,high,lift_elevator
+448,Sudden power cut affecting entire wing C,high,electrical
+449,Water outage for 2 days no response from management,high,water_plumbing
+450,Clubhouse TV remote not working,low,amenities
+451,electric shock felt near 1st floor outlet and it is causing inconvenience to residents,high,electrical
+452,voltage fluctuation in basement lights and appliances,high,electrical
+453,main power failure in 3rd floor affecting multiple homes and it is causing inconvenience to residents,high,electrical
+454,smoke seen near the electrical panel at 1st floor and there is a visible fault in the system,high,electrical
+455,short circuit sound near outside flat 302 wiring and the problem repeats every day,high,electrical
+456,voltage fluctuation in corridor lights and appliances and i noticed it while passing by,high,electrical
+457,burning smell from common wash area meter panel and needs repair,high,electrical
+458,electric shock felt near children's play area outlet and the problem repeats every day,high,electrical
+459,main power failure in mail room affecting multiple homes,high,electrical
+460,feeder line issue leaving tower b without supply and the condition is getting worse,high,electrical
+461,electric shock felt near 2nd floor outlet,high,electrical
+462,burning smell from basement meter panel and needs repair,high,electrical
+463,complete blackout in main lobby for more than a week and the damage is visible from the corridor,high,electrical
+464,frequent tripping of main mcb in 3rd floor and it is causing inconvenience to residents,high,electrical
+465,short circuit sound near terrace wiring and the condition is getting worse,high,electrical
+466,complete blackout in 2nd floor from last night and the problem repeats every day,high,electrical
+467,complete blackout in terrace since yesterday evening and residents are using an alternate route,high,electrical
+468,smoke seen near the electrical panel at common wash area and needs repair,high,electrical
+469,short circuit sound near parking block wiring and the condition is getting worse,high,electrical
+470,feeder line issue leaving beside the lift lobby without supply and it is causing inconvenience to residents,high,electrical
+471,sparking from switchboard in children's play area and it is causing inconvenience to residents,high,electrical
+472,short circuit sound near 3rd floor wiring and residents are using an alternate route,high,electrical
+473,voltage fluctuation in corridor lights and appliances and needs repair,high,electrical
+474,staircase light in mail room is dim and the condition is getting worse,low,electrical
+475,fan regulator is loose in beside the lift lobby,low,electrical
+476,bulb blinking continuously in corridor,low,electrical
+477,bulb blinking continuously in near entrance gate and the problem repeats every day,low,electrical
+478,bulb blinking continuously in near entrance gate and needs inspection,low,electrical
+479,switch panel at beside the lift lobby is damaged and needs repair,low,electrical
+480,light not working in basement and i noticed it while passing by,low,electrical
+481,light not working in clubhouse and the condition is getting worse,low,electrical
+482,wiring cover near 3rd floor is loose and the condition is getting worse,low,electrical
+483,wiring cover near beside the lift lobby is loose and it is causing inconvenience to residents,low,electrical
+484,staircase light in corridor is dim and the condition is getting worse,low,electrical
+485,bulb blinking continuously in terrace and it is causing inconvenience to residents,low,electrical
+486,wiring cover near basement is loose,low,electrical
+487,common corridor light at 1st floor needs replacement,low,electrical
+488,fan regulator is loose in 2nd floor,low,electrical
+489,common corridor light at 3rd floor needs replacement and the condition is getting worse,low,electrical
+490,wiring cover near staircase landing is loose and the problem repeats every day,low,electrical
+491,wiring cover near corridor is loose,low,electrical
+492,exhaust fan in children's play area is not rotating properly and needs repair,low,electrical
+493,light not working in basement and the condition is getting worse,low,electrical
+494,common corridor light at basement needs replacement and it is causing inconvenience to residents,low,electrical
+495,meter box door at mail room is not closing properly and there is a visible fault in the system,low,electrical
+496,bulb blinking continuously in mail room and needs repair,low,electrical
+497,meter box door at basement is not closing properly,low,electrical
+498,one socket in main lobby is not supplying power and needs repair,low,electrical
+499,one socket in terrace is not supplying power and needs repair,low,electrical
+500,light not working in terrace and needs inspection,low,electrical
+501,exhaust fan in beside the lift lobby is not rotating properly and the condition is getting worse,low,electrical
+502,bulb blinking continuously in staircase landing and the condition is getting worse,low,electrical
+503,common corridor light at 2nd floor needs replacement and it is causing inconvenience to residents,low,electrical
+504,meter box door at main lobby is not closing properly and the problem repeats every day,low,electrical
+505,switch panel at 3rd floor is damaged and needs repair,low,electrical
+506,fan regulator is loose in outside flat 302 and it is causing inconvenience to residents,low,electrical
+507,fan regulator is loose in corridor and i noticed it while passing by,low,electrical
+508,common corridor light at clubhouse needs replacement and there is a visible fault in the system,low,electrical
+509,bulb blinking continuously in mail room,low,electrical
+510,wiring cover near near the gym is loose and it is causing inconvenience to residents,low,electrical
+511,main water line failure affecting near entrance gate and needs inspection,high,water_plumbing
+512,pipe burst near clubhouse causing heavy leakage and i noticed it while passing by,high,water_plumbing
+513,severe leakage from ceiling pipe in beside the lift lobby and the condition is getting worse,high,water_plumbing
+514,water coming through the wall near tower b and needs inspection,high,water_plumbing
+515,pipe burst near basement causing heavy leakage and needs inspection,high,water_plumbing
+516,bursted pipe inside staircase landing soaking the floor and the condition is getting worse,high,water_plumbing
+517,continuous water overflow from tank at near entrance gate and the problem repeats every day,high,water_plumbing
+518,no water supply in 3rd floor since the weekend,high,water_plumbing
+519,no water supply in common wash area for several hours and i noticed it while passing by,high,water_plumbing
+520,severe leakage from ceiling pipe in beside the lift lobby,high,water_plumbing
+521,pipe burst near parking block causing heavy leakage and it is causing inconvenience to residents,high,water_plumbing
+522,water coming through the wall near parking block,high,water_plumbing
+523,continuous water overflow from tank at children's play area and the damage is visible from the corridor,high,water_plumbing
+524,main water line failure affecting basement and it is causing inconvenience to residents,high,water_plumbing
+525,water flooding from the bathroom line in clubhouse and needs repair,high,water_plumbing
+526,no water supply in main lobby for more than a week and the problem repeats every day,high,water_plumbing
+527,main water line failure affecting tower a and needs repair,high,water_plumbing
+528,no water supply in security cabin from last night and the problem repeats every day,high,water_plumbing
+529,severe leakage from ceiling pipe in children's play area and it is causing inconvenience to residents,high,water_plumbing
+530,no water supply in staircase landing since the weekend and needs inspection,high,water_plumbing
+531,pipe burst near tower a causing heavy leakage and the condition is getting worse,high,water_plumbing
+532,water coming through the wall near common wash area and needs inspection,high,water_plumbing
+533,water flooding from the bathroom line in outside flat 302,high,water_plumbing
+534,water filter line at corridor needs checking and needs repair,low,water_plumbing
+535,water filter line at near entrance gate needs checking and it is causing inconvenience to residents,low,water_plumbing
+536,bathroom faucet at tower a is loose,low,water_plumbing
+537,plumbing joint near beside the lift lobby is wet and needs repair,low,water_plumbing
+538,tap in common wash area is dripping continuously and the condition is getting worse,low,water_plumbing
+539,water supply in near entrance gate is irregular and needs inspection,low,water_plumbing
+540,shower connection in tower b is weak and needs repair,low,water_plumbing
+541,shower connection in main lobby is weak and it is causing inconvenience to residents,low,water_plumbing
+542,low water pressure at tower b and needs repair,low,water_plumbing
+543,water filter line at near the gym needs checking and needs repair,low,water_plumbing
+544,taps in staircase landing are taking time to fill the bucket and the condition is getting worse,low,water_plumbing
+545,tap in tower b is dripping continuously and the problem repeats every day,low,water_plumbing
+546,bathroom faucet at tower b is loose and it is causing inconvenience to residents,low,water_plumbing
+547,low water pressure at 2nd floor and it is causing inconvenience to residents,low,water_plumbing
+548,tap in mail room is dripping continuously and the condition is getting worse,low,water_plumbing
+549,shower connection in security cabin is weak and it is causing inconvenience to residents,low,water_plumbing
+550,low water pressure at basement and it is causing inconvenience to residents,low,water_plumbing
+551,plumbing joint near mail room is wet and the problem repeats every day,low,water_plumbing
+552,plumbing joint near beside the lift lobby is wet and it is causing inconvenience to residents,low,water_plumbing
+553,plumbing joint near corridor is wet and the condition is getting worse,low,water_plumbing
+554,taps in mail room are taking time to fill the bucket and the problem repeats every day,low,water_plumbing
+555,taps in 3rd floor are taking time to fill the bucket and needs inspection,low,water_plumbing
+556,leakage from wash basin pipe in common wash area and the condition is getting worse,low,water_plumbing
+557,bathroom faucet at terrace is loose,low,water_plumbing
+558,shower connection in corridor is weak and needs repair,low,water_plumbing
+559,low water pressure at staircase landing and the problem repeats every day,low,water_plumbing
+560,water filter line at 1st floor needs checking,low,water_plumbing
+561,leakage from wash basin pipe in tower b and it is causing inconvenience to residents,low,water_plumbing
+562,plumbing joint near near the gym is wet and the problem repeats every day,low,water_plumbing
+563,water supply in corridor is irregular and needs repair,low,water_plumbing
+564,leakage from wash basin pipe in terrace and the problem repeats every day,low,water_plumbing
+565,water filter line at beside the lift lobby needs checking and it is causing inconvenience to residents,low,water_plumbing
+566,water filter line at 1st floor needs checking and there is a visible fault in the system,low,water_plumbing
+567,taps in main lobby are taking time to fill the bucket and needs repair,low,water_plumbing
+568,leakage from wash basin pipe in staircase landing and needs inspection,low,water_plumbing
+569,shower connection in tower a is weak and the problem repeats every day,low,water_plumbing
+570,tap in security cabin is dripping continuously and needs inspection,low,water_plumbing
+571,manhole overflow outside 3rd floor and the issue is affecting nearby flats,high,sewage_drainage
+572,manhole overflow outside 1st floor and it is causing inconvenience to residents,high,sewage_drainage
+573,sewer backup near basement is spreading and the condition is getting worse,high,sewage_drainage
+574,sewage line blockage affecting children's play area and the problem repeats every day,high,sewage_drainage
+575,foul smell from the drain near tower b and needs inspection,high,sewage_drainage
+576,severe stench from the drainage pit at terrace,high,sewage_drainage
+577,severe stench from the drainage pit at clubhouse and the problem repeats every day,high,sewage_drainage
+578,severe stench from the drainage pit at basement and it is causing inconvenience to residents,high,sewage_drainage
+579,dirty water from drain entering children's play area,high,sewage_drainage
+580,dirty water from drain entering security cabin and needs inspection,high,sewage_drainage
+581,sewer backup near parking block is spreading and the condition is getting worse,high,sewage_drainage
+582,overflow from the main drain beside tower a and needs repair,high,sewage_drainage
+583,severe stench from the drainage pit at tower a and the problem repeats every day,high,sewage_drainage
+584,drainage water coming back up in tower a and the problem repeats every day,high,sewage_drainage
+585,sewer backup near outside flat 302 is spreading,high,sewage_drainage
+586,sewer backup near common wash area is spreading and the problem repeats every day,high,sewage_drainage
+587,wastewater spilling around tower a and it is causing inconvenience to residents,high,sewage_drainage
+588,sewage line blockage affecting beside the lift lobby,high,sewage_drainage
+589,manhole overflow outside corridor and the condition is getting worse,high,sewage_drainage
+590,sewer backup near security cabin is spreading,high,sewage_drainage
+591,sewage line blockage affecting clubhouse and needs inspection,high,sewage_drainage
+592,severe stench from the drainage pit at children's play area and needs repair,high,sewage_drainage
+593,overflow from the main drain beside common wash area and needs inspection,high,sewage_drainage
+594,drain cover at tower a is dirty and the condition is getting worse,low,sewage_drainage
+595,small blockage in the sink drain at common wash area and the condition is getting worse,low,sewage_drainage
+596,small blockage in the sink drain at security cabin,low,sewage_drainage
+597,small blockage in the sink drain at tower b and the damage is visible from the corridor,low,sewage_drainage
+598,drain cover at 1st floor is dirty,low,sewage_drainage
+599,slow drainage in beside the lift lobby and the condition is getting worse,low,sewage_drainage
+600,drain in basement needs a quick cleaning and needs repair,low,sewage_drainage
+601,drain in mail room needs a quick cleaning,low,sewage_drainage
+602,drain cover at security cabin is dirty and needs repair,low,sewage_drainage
+603,drain in 3rd floor needs a quick cleaning and the condition is getting worse,low,sewage_drainage
+604,overflow tray near tower b is not clearing fast,low,sewage_drainage
+605,water pooling near drain at corridor and needs repair,low,sewage_drainage
+606,drain in tower b needs a quick cleaning and it is causing inconvenience to residents,low,sewage_drainage
+607,overflow tray near 2nd floor is not clearing fast and the condition is getting worse,low,sewage_drainage
+608,small blockage in the sink drain at tower a and the condition is getting worse,low,sewage_drainage
+609,water is taking longer to drain near beside the lift lobby,low,sewage_drainage
+610,gutter line at mail room is filled with debris,low,sewage_drainage
+611,small blockage in the sink drain at tower b,low,sewage_drainage
+612,small blockage in the sink drain at tower a,low,sewage_drainage
+613,water pooling near drain at clubhouse and the problem repeats every day,low,sewage_drainage
+614,water is taking longer to drain near 3rd floor and the problem repeats every day,low,sewage_drainage
+615,drain cover at near the gym is dirty,low,sewage_drainage
+616,water pooling near drain at security cabin and it is causing inconvenience to residents,low,sewage_drainage
+617,slow drainage in corridor,low,sewage_drainage
+618,bathroom drain in clubhouse is clogged partially and it is causing inconvenience to residents,low,sewage_drainage
+619,slow drainage in main lobby and needs inspection,low,sewage_drainage
+620,water is taking longer to drain near outside flat 302,low,sewage_drainage
+621,drain in children's play area needs a quick cleaning and needs inspection,low,sewage_drainage
+622,bathroom drain in main lobby is clogged partially and the condition is getting worse,low,sewage_drainage
+623,drain in tower b needs a quick cleaning and needs repair,low,sewage_drainage
+624,bathroom drain in common wash area is clogged partially,low,sewage_drainage
+625,gutter line at near entrance gate is filled with debris and needs repair,low,sewage_drainage
+626,slow drainage in staircase landing and the condition is getting worse,low,sewage_drainage
+627,drain in 2nd floor needs a quick cleaning and it is causing inconvenience to residents,low,sewage_drainage
+628,water is taking longer to drain near tower b,low,sewage_drainage
+629,slow drainage in near the gym and needs inspection,low,sewage_drainage
+630,water pooling near drain at 1st floor and residents are using an alternate route,low,sewage_drainage
+631,ceiling plaster falling at mail room and needs repair,high,civil_structural
+632,deep structural crack in the wall at near entrance gate and the problem repeats every day,high,civil_structural
+633,part of the ceiling at security cabin is sagging and it is causing inconvenience to residents,high,civil_structural
+634,concrete pieces falling from terrace beam and the problem repeats every day,high,civil_structural
+635,ceiling plaster falling at tower a and the problem repeats every day,high,civil_structural
+636,wall section near tower a is separating and the condition is getting worse,high,civil_structural
+637,deep structural crack in the wall at outside flat 302 and needs repair,high,civil_structural
+638,wall section near security cabin is separating and it is causing inconvenience to residents,high,civil_structural
+639,wall section near terrace is separating and the problem repeats every day,high,civil_structural
+640,broken railing near clubhouse poses a safety risk and the problem repeats every day,high,civil_structural
+641,loose concrete patch above 2nd floor and the condition is getting worse,high,civil_structural
+642,loose concrete patch above terrace,high,civil_structural
+643,concrete pieces falling from near entrance gate beam and the problem repeats every day,high,civil_structural
+644,part of the ceiling at basement is sagging and the condition is getting worse,high,civil_structural
+645,concrete pieces falling from corridor beam and needs repair,high,civil_structural
+646,deep structural crack in the wall at common wash area and the problem repeats every day,high,civil_structural
+647,damaged column near beside the lift lobby needs inspection and the condition is getting worse,high,civil_structural
+648,part of the ceiling at beside the lift lobby is sagging and residents are using an alternate route,high,civil_structural
+649,deep structural crack in the wall at clubhouse,high,civil_structural
+650,ceiling plaster falling at mail room,high,civil_structural
+651,large crack on the wall near common wash area and needs inspection,high,civil_structural
+652,damaged column near corridor needs inspection and it is causing inconvenience to residents,high,civil_structural
+653,loose concrete patch above outside flat 302 and the condition is getting worse,high,civil_structural
+654,cupboard hinge in near the gym is loose and needs repair,low,civil_structural
+655,floor tile at parking block is hollow sounding and the condition is getting worse,low,civil_structural
+656,window latch in mail room is not fitting properly and the problem repeats every day,low,civil_structural
+657,minor plaster damage near tower b and needs repair,low,civil_structural
+658,wall seepage mark near outside flat 302 and the condition is getting worse,low,civil_structural
+659,window latch in mail room is not fitting properly and needs repair,low,civil_structural
+660,minor plaster damage near basement and it is causing inconvenience to residents,low,civil_structural
+661,wall seepage mark near outside flat 302,low,civil_structural
+662,paint peeling on the wall at tower a and it is causing inconvenience to residents,low,civil_structural
+663,minor plaster damage near tower b and the damage is visible from the corridor,low,civil_structural
+664,tile chip near near the gym entrance and the condition is getting worse,low,civil_structural
+665,cupboard hinge in 2nd floor is loose,low,civil_structural
+666,floor tile at children's play area is hollow sounding and needs inspection,low,civil_structural
+667,wall seepage mark near corridor and it is causing inconvenience to residents,low,civil_structural
+668,cabinet shutter at children's play area is sticking and needs inspection,low,civil_structural
+669,cupboard hinge in parking block is loose and the problem repeats every day,low,civil_structural
+670,cabinet shutter at children's play area is sticking,low,civil_structural
+671,window latch in beside the lift lobby is not fitting properly and needs inspection,low,civil_structural
+672,window latch in outside flat 302 is not fitting properly,low,civil_structural
+673,tile chip near security cabin entrance and it is causing inconvenience to residents,low,civil_structural
+674,tile chip near 3rd floor entrance and the condition is getting worse,low,civil_structural
+675,paint peeling on the wall at basement,low,civil_structural
+676,window latch in security cabin is not fitting properly and residents are using an alternate route,low,civil_structural
+677,cabinet shutter at parking block is sticking and needs inspection,low,civil_structural
+678,cabinet shutter at corridor is sticking and the condition is getting worse,low,civil_structural
+679,cupboard hinge in security cabin is loose,low,civil_structural
+680,wall seepage mark near staircase landing and the problem repeats every day,low,civil_structural
+681,wall seepage mark near basement,low,civil_structural
+682,paint peeling on the wall at tower a and the problem repeats every day,low,civil_structural
+683,minor plaster damage near 3rd floor,low,civil_structural
+684,wall seepage mark near clubhouse,low,civil_structural
+685,cabinet shutter at staircase landing is sticking and needs inspection,low,civil_structural
+686,door frame at near the gym is slightly misaligned and the problem repeats every day,low,civil_structural
+687,door frame at parking block is slightly misaligned,low,civil_structural
+688,hairline crack on the wall near parking block and the problem repeats every day,low,civil_structural
+689,tile chip near outside flat 302 entrance and the issue is affecting nearby flats,low,civil_structural
+690,window latch in 2nd floor is not fitting properly and it is causing inconvenience to residents,low,civil_structural
+691,waste bins at 3rd floor are overflowing and smelling and the problem repeats every day,high,cleaning_waste
+692,trash collection near near entrance gate has been missed repeatedly and it is causing inconvenience to residents,high,cleaning_waste
+693,waste dumped near near the gym is attracting insects and needs repair,high,cleaning_waste
+694,garbage pile near 2nd floor has not been cleared for days and needs repair,high,cleaning_waste
+695,waste bins at security cabin are overflowing and smelling,high,cleaning_waste
+696,trash collection near near the gym has been missed repeatedly and residents are using an alternate route,high,cleaning_waste
+697,housekeeping lapse at near the gym is affecting residents and it is causing inconvenience to residents,high,cleaning_waste
+698,wet waste near tower b is decomposing,high,cleaning_waste
+699,waste bins at beside the lift lobby are overflowing and smelling and needs repair,high,cleaning_waste
+700,waste dumped near corridor is attracting insects and needs repair,high,cleaning_waste
+701,stale garbage around basement is spreading odor and needs inspection,high,cleaning_waste
+702,housekeeping lapse at children's play area is affecting residents,high,cleaning_waste
+703,waste bins at 3rd floor are overflowing and smelling,high,cleaning_waste
+704,trash collection near parking block has been missed repeatedly and the condition is getting worse,high,cleaning_waste
+705,waste bins at corridor are overflowing and smelling and the problem repeats every day,high,cleaning_waste
+706,garbage pile near tower b has not been cleared for days,high,cleaning_waste
+707,overflowing dumpster near near entrance gate needs removal and the condition is getting worse,high,cleaning_waste
+708,common area at clubhouse has accumulated litter and the problem repeats every day,high,cleaning_waste
+709,wet waste near children's play area is decomposing and it is causing inconvenience to residents,high,cleaning_waste
+710,waste dumped near corridor is attracting insects,high,cleaning_waste
+711,corridor at tower a is heavily dirty and slippery and needs inspection,high,cleaning_waste
+712,garbage pile near main lobby has not been cleared for days,high,cleaning_waste
+713,corridor at 1st floor is heavily dirty and slippery and needs repair,high,cleaning_waste
+714,housekeeping in mail room needs a round of cleaning and needs inspection,low,cleaning_waste
+715,litter near common wash area entrance should be picked up and the issue is affecting nearby flats,low,cleaning_waste
+716,bin near near the gym was not emptied on time and needs inspection,low,cleaning_waste
+717,dustbin lid at corridor is dirty and needs repair,low,cleaning_waste
+718,litter near staircase landing entrance should be picked up and needs repair,low,cleaning_waste
+719,common wash area at tower b needs mopping,low,cleaning_waste
+720,staircase at terrace needs sweeping and the issue is affecting nearby flats,low,cleaning_waste
+721,litter near staircase landing entrance should be picked up and needs inspection,low,cleaning_waste
+722,floor near basement has mud marks and the condition is getting worse,low,cleaning_waste
+723,housekeeping in main lobby needs a round of cleaning and it is causing inconvenience to residents,low,cleaning_waste
+724,staircase at near entrance gate needs sweeping and needs repair,low,cleaning_waste
+725,dust accumulated in the corridor at corridor,low,cleaning_waste
+726,floor near outside flat 302 has mud marks and the condition is getting worse,low,cleaning_waste
+727,housekeeping in tower b needs a round of cleaning,low,cleaning_waste
+728,floor near main lobby has mud marks,low,cleaning_waste
+729,housekeeping in basement needs a round of cleaning and it is causing inconvenience to residents,low,cleaning_waste
+730,housekeeping in near entrance gate needs a round of cleaning and the problem repeats every day,low,cleaning_waste
+731,litter near common wash area entrance should be picked up and the problem repeats every day,low,cleaning_waste
+732,bin near 3rd floor was not emptied on time and the problem repeats every day,low,cleaning_waste
+733,floor near children's play area has mud marks,low,cleaning_waste
+734,bin near tower a was not emptied on time and it is causing inconvenience to residents,low,cleaning_waste
+735,bin near 3rd floor was not emptied on time and needs repair,low,cleaning_waste
+736,leaves collected near outside flat 302 should be removed and the problem repeats every day,low,cleaning_waste
+737,floor near parking block has mud marks and needs repair,low,cleaning_waste
+738,dustbin lid at tower b is dirty and needs inspection,low,cleaning_waste
+739,washroom at 3rd floor needs sanitizing and needs repair,low,cleaning_waste
+740,dust accumulated in the corridor at 2nd floor,low,cleaning_waste
+741,common wash area at near the gym needs mopping and it is causing inconvenience to residents,low,cleaning_waste
+742,washroom at 2nd floor needs sanitizing and needs inspection,low,cleaning_waste
+743,leaves collected near security cabin should be removed and needs repair,low,cleaning_waste
+744,common wash area at common wash area needs mopping,low,cleaning_waste
+745,staircase at mail room needs sweeping and needs inspection,low,cleaning_waste
+746,floor near tower b has mud marks and the problem repeats every day,low,cleaning_waste
+747,floor near near the gym has mud marks,low,cleaning_waste
+748,floor near basement has mud marks and needs inspection,low,cleaning_waste
+749,leaves collected near parking block should be removed and it is causing inconvenience to residents,low,cleaning_waste
+750,bin near children's play area was not emptied on time and there is a visible fault in the system,low,cleaning_waste
+751,parking gate area blocked by an outsider vehicle and the condition is getting worse,high,parking
+752,vehicle blocking the basement exit at parking block and it is causing inconvenience to residents,high,parking
+753,vehicle blocking the basement exit at 1st floor and i noticed it while passing by,high,parking
+754,driveway blocked by a vehicle near common wash area and it is causing inconvenience to residents,high,parking
+755,outsider car parked in restricted area at parking block and the problem repeats every day,high,parking
+756,personal parking space blocked at near entrance gate and the problem repeats every day,high,parking
+757,outsider car parked in restricted area at near the gym,high,parking
+758,parking access blocked for residents at children's play area and it is causing inconvenience to residents,high,parking
+759,unauthorized parking near mail room is preventing entry and needs inspection,high,parking
+760,car parked across two slots at staircase landing and needs repair,high,parking
+761,unauthorized parking near terrace is preventing entry and the problem repeats every day,high,parking
+762,driveway blocked by a vehicle near near the gym,high,parking
+763,car parked across two slots at children's play area and needs inspection,high,parking
+764,personal parking space blocked at main lobby and it is causing inconvenience to residents,high,parking
+765,outsider car parked in restricted area at corridor and the problem repeats every day,high,parking
+766,car parked across two slots at children's play area,high,parking
+767,parking access blocked for residents at near entrance gate and needs repair,high,parking
+768,personal parking space blocked at children's play area and needs inspection,high,parking
+769,personal parking space blocked at common wash area,high,parking
+770,unauthorized parking near security cabin is preventing entry and needs repair,high,parking
+771,parking gate area blocked by an outsider vehicle and needs inspection,high,parking
+772,driveway blocked by a vehicle near parking block and the problem repeats every day,high,parking
+773,unauthorized parking near clubhouse is preventing entry,high,parking
+774,speed breaker in parking area at corridor is damaged,low,parking
+775,garage mirror at near the gym is dusty and the condition is getting worse,low,parking
+776,parking signage near tower b is not visible and it is causing inconvenience to residents,low,parking
+777,wheel stopper near clubhouse is broken and the condition is getting worse,low,parking
+778,bike parked slightly outside the line at near entrance gate and it is causing inconvenience to residents,low,parking
+779,parking light at near entrance gate is dim and the problem repeats every day,low,parking
+780,garage mirror at 2nd floor is dusty and needs inspection,low,parking
+781,parking slot marking at children's play area has faded and the damage is visible from the corridor,low,parking
+782,bike parked slightly outside the line at outside flat 302,low,parking
+783,wheel stopper near beside the lift lobby is broken and the problem repeats every day,low,parking
+784,garage mirror at security cabin is dusty,low,parking
+785,garage mirror at 2nd floor is dusty,low,parking
+786,speed breaker in parking area at 2nd floor is damaged and it is causing inconvenience to residents,low,parking
+787,parking lane near beside the lift lobby is narrow,low,parking
+788,speed breaker in parking area at tower b is damaged and the problem repeats every day,low,parking
+789,wheel stopper near tower a is broken and needs repair,low,parking
+790,parking lane near mail room is narrow and the damage is visible from the corridor,low,parking
+791,garage mirror at security cabin is dusty and the problem repeats every day,low,parking
+792,bike parked slightly outside the line at corridor and it is causing inconvenience to residents,low,parking
+793,parking signage near beside the lift lobby is not visible,low,parking
+794,bike parked slightly outside the line at common wash area and needs repair,low,parking
+795,visitor parking board at corridor is old and needs inspection,low,parking
+796,parking slot marking at 3rd floor has faded and it is causing inconvenience to residents,low,parking
+797,parking signage near 1st floor is not visible,low,parking
+798,parking signage near 3rd floor is not visible and needs inspection,low,parking
+799,parking lane near outside flat 302 is narrow and the condition is getting worse,low,parking
+800,garage mirror at children's play area is dusty and the problem repeats every day,low,parking
+801,bike parked slightly outside the line at outside flat 302 and needs repair,low,parking
+802,wheel stopper near tower a is broken,low,parking
+803,parking signage near security cabin is not visible and needs inspection,low,parking
+804,parking floor paint at mail room needs refreshing and the condition is getting worse,low,parking
+805,garage mirror at staircase landing is dusty and the problem repeats every day,low,parking
+806,bike parked slightly outside the line at mail room,low,parking
+807,wheel stopper near children's play area is broken and needs inspection,low,parking
+808,parking signage near main lobby is not visible,low,parking
+809,speed breaker in parking area at parking block is damaged,low,parking
+810,parking light at parking block is dim and needs inspection,low,parking
+811,lift is shaking unusually at security cabin and the problem repeats every day,high,lift_elevator
+812,people are trapped in the lift at 3rd floor and the condition is getting worse,high,lift_elevator
+813,elevator stopped with residents inside at mail room and the damage is visible from the corridor,high,lift_elevator
+814,lift is not moving from the ground floor at outside flat 302 and needs repair,high,lift_elevator
+815,lift is not moving from the ground floor at 2nd floor and needs inspection,high,lift_elevator
+816,lift door is not opening at main lobby and needs inspection,high,lift_elevator
+817,lift is not moving from the ground floor at tower b and i noticed it while passing by,high,lift_elevator
+818,lift is not moving from the ground floor at tower a and it is causing inconvenience to residents,high,lift_elevator
+819,lift is not moving from the ground floor at 3rd floor and the condition is getting worse,high,lift_elevator
+820,people are trapped in the lift at near the gym and the problem repeats every day,high,lift_elevator
+821,lift is stuck between floors at 3rd floor and the condition is getting worse,high,lift_elevator
+822,lift control panel stopped responding at outside flat 302 and needs repair,high,lift_elevator
+823,lift is not moving from the ground floor at tower b and the problem repeats every day,high,lift_elevator
+824,lift is shaking unusually at tower b and the condition is getting worse,high,lift_elevator
+825,lift is stuck between floors at main lobby and needs repair,high,lift_elevator
+826,emergency alarm in the lift at staircase landing is not working and needs inspection,high,lift_elevator
+827,elevator power failed at children's play area during use and the problem repeats every day,high,lift_elevator
+828,elevator power failed at near entrance gate during use and the damage is visible from the corridor,high,lift_elevator
+829,emergency alarm in the lift at basement is not working and the problem repeats every day,high,lift_elevator
+830,lift door is not opening at basement and needs repair,high,lift_elevator
+831,people are trapped in the lift at corridor and the problem repeats every day,high,lift_elevator
+832,door closing speed in lift at outside flat 302 feels slow and the problem repeats every day,low,lift_elevator
+833,lift cabin mirror at security cabin is damaged and needs inspection,low,lift_elevator
+834,lift handrail at 1st floor is loose and it is causing inconvenience to residents,low,lift_elevator
+835,lift handrail at clubhouse is loose,low,lift_elevator
+836,lift button for tower b floor is hard to press and needs inspection,low,lift_elevator
+837,lift announcement speaker at 1st floor is unclear and there is a visible fault in the system,low,lift_elevator
+838,lift floor indicator at children's play area is faint,low,lift_elevator
+839,lift interior panel at 2nd floor needs cleaning and it is causing inconvenience to residents,low,lift_elevator
+840,lift floor indicator at 3rd floor is faint and the problem repeats every day,low,lift_elevator
+841,lift announcement speaker at tower a is unclear,low,lift_elevator
+842,lift interior panel at children's play area needs cleaning and the problem repeats every day,low,lift_elevator
+843,lift cabin mirror at staircase landing is damaged,low,lift_elevator
+844,lift button for parking block floor is hard to press and it is causing inconvenience to residents,low,lift_elevator
+845,lift handrail at parking block is loose and it is causing inconvenience to residents,low,lift_elevator
+846,door closing speed in lift at main lobby feels slow and it is causing inconvenience to residents,low,lift_elevator
+847,door closing speed in lift at near entrance gate feels slow and needs repair,low,lift_elevator
+848,lift button for children's play area floor is hard to press and needs repair,low,lift_elevator
+849,lift waiting time at tower b is longer than usual and needs inspection,low,lift_elevator
+850,lift waiting time at outside flat 302 is longer than usual and it is causing inconvenience to residents,low,lift_elevator
+851,lift handrail at main lobby is loose and the problem repeats every day,low,lift_elevator
+852,fan inside the lift at 2nd floor is noisy,low,lift_elevator
+853,lift handrail at common wash area is loose and needs repair,low,lift_elevator
+854,fan inside the lift at corridor is noisy and the condition is getting worse,low,lift_elevator
+855,lift cabin mirror at near entrance gate is damaged and the condition is getting worse,low,lift_elevator
+856,lift handrail at near entrance gate is loose and the damage is visible from the corridor,low,lift_elevator
+857,lift handrail at beside the lift lobby is loose and the condition is getting worse,low,lift_elevator
+858,lift floor indicator at near the gym is faint and it is causing inconvenience to residents,low,lift_elevator
+859,lift floor indicator at beside the lift lobby is faint and needs inspection,low,lift_elevator
+860,lift floor indicator at staircase landing is faint and needs repair,low,lift_elevator
+861,door closing speed in lift at beside the lift lobby feels slow,low,lift_elevator
+862,lift waiting time at beside the lift lobby is longer than usual and the problem repeats every day,low,lift_elevator
+863,door closing speed in lift at parking block feels slow and needs inspection,low,lift_elevator
+864,elevator display at children's play area is flickering and the condition is getting worse,low,lift_elevator
+865,lift handrail at staircase landing is loose and it is causing inconvenience to residents,low,lift_elevator
+866,theatre room ac at parking block has stopped and it is causing inconvenience to residents,high,amenities
+867,gym equipment at near entrance gate is broken and unsafe,high,amenities
+868,swimming pool filtration at corridor has failed,high,amenities
+869,play area structure at 1st floor is damaged and the condition is getting worse,high,amenities
+870,children's activity area at security cabin has broken equipment and needs inspection,high,amenities
+871,theatre room ac at 2nd floor has stopped and it is causing inconvenience to residents,high,amenities
+872,gym equipment at main lobby is broken and unsafe,high,amenities
+873,sports court light at security cabin is out,high,amenities
+874,gym equipment at tower b is broken and unsafe and needs inspection,high,amenities
+875,children's activity area at beside the lift lobby has broken equipment and the problem repeats every day,high,amenities
+876,pool area at mail room is flooded and the problem repeats every day,high,amenities
+877,swimming pool filtration at common wash area has failed and the condition is getting worse,high,amenities
+878,theatre room ac at main lobby has stopped and the problem repeats every day,high,amenities
+879,theatre room ac at outside flat 302 has stopped and it is causing inconvenience to residents,high,amenities
+880,sports court light at corridor is out and needs repair,high,amenities
+881,swimming pool filtration at main lobby has failed and needs inspection,high,amenities
+882,clubhouse electrical system at 1st floor is not working and there is a visible fault in the system,high,amenities
+883,pool deck at tower a is slippery and it is causing inconvenience to residents,low,amenities
+884,community hall projector at 1st floor is dim and the condition is getting worse,low,amenities
+885,clubhouse sofa fabric at 2nd floor is torn and needs inspection,low,amenities
+886,play area at terrace needs repainting and the condition is getting worse,low,amenities
+887,theatre seating at children's play area needs cleaning and it is causing inconvenience to residents,low,amenities
+888,pool deck at parking block is slippery and needs repair,low,amenities
+889,kids play mat at security cabin is worn out and the condition is getting worse,low,amenities
+890,community hall projector at 3rd floor is dim,low,amenities
+891,community hall projector at basement is dim and it is causing inconvenience to residents,low,amenities
+892,kids play mat at parking block is worn out and the problem repeats every day,low,amenities
+893,kids play mat at mail room is worn out and the condition is getting worse,low,amenities
+894,community hall projector at security cabin is dim and the problem repeats every day,low,amenities
+895,gym treadmill at mail room needs servicing and needs repair,low,amenities
+896,community hall projector at 2nd floor is dim and the condition is getting worse,low,amenities
+897,gym treadmill at terrace needs servicing and the condition is getting worse,low,amenities
+898,clubhouse sofa fabric at outside flat 302 is torn and needs repair,low,amenities
+899,amenity room at 3rd floor has dust buildup and needs repair,low,amenities
+900,gym treadmill at tower b needs servicing and the problem repeats every day,low,amenities
+901,play area at corridor needs repainting and needs repair,low,amenities
+902,court net at terrace is loose and the condition is getting worse,low,amenities
+903,amenity room at basement has dust buildup and it is causing inconvenience to residents,low,amenities
+904,play area at clubhouse needs repainting and needs inspection,low,amenities
+905,pool deck at beside the lift lobby is slippery and the problem repeats every day,low,amenities
+906,clubhouse sofa fabric at clubhouse is torn and the damage is visible from the corridor,low,amenities
+907,theatre seating at staircase landing needs cleaning and the problem repeats every day,low,amenities
+908,court net at near the gym is loose and it is causing inconvenience to residents,low,amenities
+909,pool water at basement looks cloudy and it is causing inconvenience to residents,low,amenities
+910,gym treadmill at clubhouse needs servicing and needs repair,low,amenities
+911,noise disturbance near beside the lift lobby is affecting residents and the issue is affecting nearby flats,high,other_general
+912,unexpected water seepage near tower b from an unknown source and it is causing inconvenience to residents,high,other_general
+913,unidentified hazard near common wash area should be checked and i noticed it while passing by,high,other_general
+914,unexpected water seepage near clubhouse from an unknown source and needs inspection,high,other_general
+915,security issue near beside the lift lobby needs attention and it is causing inconvenience to residents,high,other_general
+916,emergency access path near 2nd floor is blocked and the problem repeats every day,high,other_general
+917,unexpected water seepage near common wash area from an unknown source and there is a visible fault in the system,high,other_general
+918,smoke smell noticed near terrace from an unknown source and the problem repeats every day,high,other_general
+919,noise disturbance near tower b is affecting residents,high,other_general
+920,unexpected water seepage near corridor from an unknown source and needs repair,high,other_general
+921,noise disturbance near tower a is affecting residents and the condition is getting worse,high,other_general
+922,unknown safety concern reported at mail room and it is causing inconvenience to residents,high,other_general
+923,noise disturbance near 2nd floor is affecting residents and the condition is getting worse,high,other_general
+924,unidentified hazard near near the gym should be checked and residents are using an alternate route,high,other_general
+925,unidentified hazard near beside the lift lobby should be checked and the problem repeats every day,high,other_general
+926,community suggestion for waste segregation at tower b and it is causing inconvenience to residents,low,other_general
+927,request to add more seating near security cabin and needs repair,low,other_general
+928,need better signage near beside the lift lobby and needs repair,low,other_general
+929,feedback on garden maintenance at beside the lift lobby and needs inspection,low,other_general
+930,community suggestion for waste segregation at near entrance gate,low,other_general
+931,feedback on garden maintenance at common wash area and needs inspection,low,other_general
+932,request to place an extra bench at 2nd floor,low,other_general
+933,request for better lighting near beside the lift lobby and i noticed it while passing by,low,other_general
+934,need better signage near common wash area and it is causing inconvenience to residents,low,other_general
+935,need better signage near security cabin and the problem repeats every day,low,other_general
+936,feedback on garden maintenance at security cabin and the condition is getting worse,low,other_general
+937,community suggestion for waste segregation at main lobby and the problem repeats every day,low,other_general
+938,request for a clearer society rule board at 2nd floor and the problem repeats every day,low,other_general
+939,suggestion to improve notice board at 1st floor and the problem repeats every day,low,other_general
+940,need better signage near 3rd floor and the issue is affecting nearby flats,low,other_general
+941,request for a clearer society rule board at mail room and it is causing inconvenience to residents,low,other_general
+942,general observation about traffic flow at security cabin,low,other_general
+943,request for a clearer society rule board at beside the lift lobby,low,other_general
+944,request for a clearer society rule board at tower a and it is causing inconvenience to residents,low,other_general
+945,request to place an extra bench at main lobby and it is causing inconvenience to residents,low,other_general
+946,general feedback about cleanliness at clubhouse and the problem repeats every day,low,other_general
+947,community suggestion for waste segregation at tower a and needs inspection,low,other_general
+948,request to place an extra bench at mail room and needs inspection,low,other_general
+949,request to add more seating near 2nd floor and needs repair,low,other_general
+950,request to place an extra bench at beside the lift lobby and the condition is getting worse,low,other_general

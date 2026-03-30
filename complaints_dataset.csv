@@ -1,0 +1,666 @@
+complaint_text,category,priority
+no power in flat please fix,Electrical,High
+no power in flat immediately,Electrical,High
+very urgent no power in flat,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+no power in flat asap,Electrical,High
+no power in flat immediately,Electrical,High
+no power in flat immediately,Electrical,High
+no power in flat please fix,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+no power in flat please fix,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+no power in flat please fix,Electrical,High
+no power in flat immediately,Electrical,High
+very urgent no power in flat please fix,Electrical,High
+no power in flat,Electrical,High
+no power in flat please fix,Electrical,High
+no power in flat please fix,Electrical,High
+no power in flat immediately,Electrical,High
+no power in flat immediately,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+no power in flat asap,Electrical,High
+no power in flat asap,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+urgent no power in flat,Electrical,High
+very urgent no power in flat asap,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+urgent no power in flat,Electrical,High
+no power in flat asap,Electrical,High
+no power in flat immediately,Electrical,High
+urgent no power in flat please fix,Electrical,High
+very urgent no power in flat immediately,Electrical,High
+no power in flat please fix,Electrical,High
+no power in flat please fix,Electrical,High
+urgent no power in flat asap,Electrical,High
+very urgent switch not working immediately,Electrical,High
+switch not working asap,Electrical,Low
+very urgent switch not working,Electrical,High
+very urgent switch not working asap,Electrical,High
+switch not working asap,Electrical,Low
+very urgent switch not working asap,Electrical,High
+switch not working asap,Electrical,Low
+switch not working please fix,Electrical,Low
+urgent switch not working immediately,Electrical,High
+very urgent switch not working immediately,Electrical,High
+switch not working please fix,Electrical,Low
+very urgent switch not working please fix,Electrical,High
+switch not working asap,Electrical,Low
+switch not working please fix,Electrical,Low
+switch not working,Electrical,Low
+switch not working,Electrical,Low
+urgent switch not working,Electrical,High
+switch not working please fix,Electrical,Low
+very urgent switch not working asap,Electrical,High
+urgent switch not working immediately,Electrical,High
+switch not working please fix,Electrical,Low
+urgent switch not working immediately,Electrical,High
+very urgent switch not working please fix,Electrical,High
+switch not working please fix,Electrical,Low
+very urgent switch not working immediately,Electrical,High
+switch not working asap,Electrical,Low
+switch not working immediately,Electrical,Low
+switch not working,Electrical,Low
+switch not working asap,Electrical,Low
+switch not working immediately,Electrical,Low
+very urgent switch not working immediately,Electrical,High
+switch not working please fix,Electrical,Low
+very urgent switch not working asap,Electrical,High
+switch not working,Electrical,Low
+switch not working immediately,Electrical,Low
+very urgent voltage fluctuation asap,Electrical,High
+very urgent voltage fluctuation,Electrical,High
+voltage fluctuation asap,Electrical,High
+urgent voltage fluctuation asap,Electrical,High
+voltage fluctuation immediately,Electrical,High
+voltage fluctuation immediately,Electrical,High
+very urgent voltage fluctuation,Electrical,High
+very urgent voltage fluctuation immediately,Electrical,High
+very urgent voltage fluctuation asap,Electrical,High
+urgent voltage fluctuation immediately,Electrical,High
+very urgent voltage fluctuation please fix,Electrical,High
+voltage fluctuation asap,Electrical,High
+voltage fluctuation immediately,Electrical,High
+voltage fluctuation please fix,Electrical,High
+very urgent voltage fluctuation immediately,Electrical,High
+voltage fluctuation,Electrical,High
+very urgent voltage fluctuation immediately,Electrical,High
+voltage fluctuation please fix,Electrical,High
+very urgent voltage fluctuation,Electrical,High
+urgent voltage fluctuation immediately,Electrical,High
+urgent voltage fluctuation asap,Electrical,High
+urgent voltage fluctuation please fix,Electrical,High
+very urgent voltage fluctuation,Electrical,High
+voltage fluctuation asap,Electrical,High
+urgent voltage fluctuation asap,Electrical,High
+urgent voltage fluctuation asap,Electrical,High
+voltage fluctuation asap,Electrical,High
+very urgent voltage fluctuation asap,Electrical,High
+voltage fluctuation immediately,Electrical,High
+urgent voltage fluctuation please fix,Electrical,High
+very urgent voltage fluctuation please fix,Electrical,High
+voltage fluctuation asap,Electrical,High
+voltage fluctuation immediately,Electrical,High
+very urgent voltage fluctuation,Electrical,High
+very urgent voltage fluctuation,Electrical,High
+very urgent no water supply immediately,Water & Plumbing,High
+urgent no water supply asap,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+no water supply,Water & Plumbing,High
+no water supply please fix,Water & Plumbing,High
+very urgent no water supply asap,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+no water supply please fix,Water & Plumbing,High
+very urgent no water supply asap,Water & Plumbing,High
+very urgent no water supply asap,Water & Plumbing,High
+very urgent no water supply asap,Water & Plumbing,High
+very urgent no water supply immediately,Water & Plumbing,High
+urgent no water supply,Water & Plumbing,High
+no water supply,Water & Plumbing,High
+urgent no water supply asap,Water & Plumbing,High
+very urgent no water supply immediately,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+urgent no water supply asap,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+very urgent no water supply,Water & Plumbing,High
+very urgent no water supply please fix,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+very urgent no water supply asap,Water & Plumbing,High
+very urgent no water supply immediately,Water & Plumbing,High
+urgent no water supply please fix,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+no water supply please fix,Water & Plumbing,High
+urgent no water supply immediately,Water & Plumbing,High
+urgent no water supply,Water & Plumbing,High
+very urgent no water supply,Water & Plumbing,High
+no water supply asap,Water & Plumbing,High
+very urgent no water supply,Water & Plumbing,High
+no water supply,Water & Plumbing,High
+urgent no water supply,Water & Plumbing,High
+no water supply,Water & Plumbing,High
+very urgent pipe burst asap,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+pipe burst please fix,Water & Plumbing,High
+urgent pipe burst asap,Water & Plumbing,High
+urgent pipe burst immediately,Water & Plumbing,High
+urgent pipe burst,Water & Plumbing,High
+very urgent pipe burst please fix,Water & Plumbing,High
+pipe burst,Water & Plumbing,High
+urgent pipe burst,Water & Plumbing,High
+urgent pipe burst,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+very urgent pipe burst please fix,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+very urgent pipe burst asap,Water & Plumbing,High
+pipe burst asap,Water & Plumbing,High
+very urgent pipe burst asap,Water & Plumbing,High
+pipe burst asap,Water & Plumbing,High
+very urgent pipe burst asap,Water & Plumbing,High
+pipe burst asap,Water & Plumbing,High
+urgent pipe burst asap,Water & Plumbing,High
+urgent pipe burst,Water & Plumbing,High
+pipe burst asap,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+very urgent pipe burst asap,Water & Plumbing,High
+pipe burst asap,Water & Plumbing,High
+urgent pipe burst,Water & Plumbing,High
+urgent pipe burst immediately,Water & Plumbing,High
+very urgent pipe burst,Water & Plumbing,High
+very urgent pipe burst please fix,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+urgent pipe burst please fix,Water & Plumbing,High
+pipe burst immediately,Water & Plumbing,High
+pipe burst please fix,Water & Plumbing,High
+urgent pipe burst,Water & Plumbing,High
+urgent low water pressure,Water & Plumbing,High
+urgent low water pressure asap,Water & Plumbing,High
+low water pressure asap,Water & Plumbing,Low
+low water pressure please fix,Water & Plumbing,Low
+low water pressure asap,Water & Plumbing,Low
+urgent low water pressure asap,Water & Plumbing,High
+low water pressure asap,Water & Plumbing,Low
+low water pressure please fix,Water & Plumbing,Low
+very urgent low water pressure please fix,Water & Plumbing,High
+low water pressure immediately,Water & Plumbing,Low
+low water pressure,Water & Plumbing,Low
+low water pressure,Water & Plumbing,Low
+low water pressure please fix,Water & Plumbing,Low
+low water pressure asap,Water & Plumbing,Low
+low water pressure immediately,Water & Plumbing,Low
+urgent low water pressure,Water & Plumbing,High
+low water pressure,Water & Plumbing,Low
+urgent low water pressure,Water & Plumbing,High
+low water pressure asap,Water & Plumbing,Low
+low water pressure please fix,Water & Plumbing,Low
+very urgent low water pressure immediately,Water & Plumbing,High
+low water pressure,Water & Plumbing,Low
+low water pressure please fix,Water & Plumbing,Low
+low water pressure please fix,Water & Plumbing,Low
+low water pressure immediately,Water & Plumbing,Low
+very urgent low water pressure immediately,Water & Plumbing,High
+low water pressure asap,Water & Plumbing,Low
+very urgent low water pressure please fix,Water & Plumbing,High
+low water pressure immediately,Water & Plumbing,Low
+very urgent low water pressure asap,Water & Plumbing,High
+low water pressure immediately,Water & Plumbing,Low
+low water pressure,Water & Plumbing,Low
+low water pressure asap,Water & Plumbing,Low
+low water pressure asap,Water & Plumbing,Low
+urgent low water pressure asap,Water & Plumbing,High
+sewage overflow,Sewage & Drainage,High
+urgent sewage overflow please fix,Sewage & Drainage,High
+very urgent sewage overflow immediately,Sewage & Drainage,High
+very urgent sewage overflow,Sewage & Drainage,High
+sewage overflow immediately,Sewage & Drainage,High
+very urgent sewage overflow immediately,Sewage & Drainage,High
+sewage overflow asap,Sewage & Drainage,High
+sewage overflow,Sewage & Drainage,High
+very urgent sewage overflow please fix,Sewage & Drainage,High
+sewage overflow please fix,Sewage & Drainage,High
+urgent sewage overflow asap,Sewage & Drainage,High
+sewage overflow please fix,Sewage & Drainage,High
+sewage overflow,Sewage & Drainage,High
+sewage overflow asap,Sewage & Drainage,High
+sewage overflow asap,Sewage & Drainage,High
+urgent sewage overflow please fix,Sewage & Drainage,High
+sewage overflow please fix,Sewage & Drainage,High
+very urgent sewage overflow please fix,Sewage & Drainage,High
+sewage overflow asap,Sewage & Drainage,High
+urgent sewage overflow asap,Sewage & Drainage,High
+sewage overflow immediately,Sewage & Drainage,High
+urgent sewage overflow please fix,Sewage & Drainage,High
+very urgent sewage overflow please fix,Sewage & Drainage,High
+very urgent sewage overflow asap,Sewage & Drainage,High
+very urgent sewage overflow asap,Sewage & Drainage,High
+very urgent sewage overflow immediately,Sewage & Drainage,High
+sewage overflow immediately,Sewage & Drainage,High
+sewage overflow asap,Sewage & Drainage,High
+sewage overflow,Sewage & Drainage,High
+very urgent sewage overflow immediately,Sewage & Drainage,High
+urgent sewage overflow immediately,Sewage & Drainage,High
+very urgent sewage overflow asap,Sewage & Drainage,High
+sewage overflow,Sewage & Drainage,High
+sewage overflow,Sewage & Drainage,High
+urgent sewage overflow please fix,Sewage & Drainage,High
+urgent drain blocked asap,Sewage & Drainage,High
+very urgent drain blocked immediately,Sewage & Drainage,High
+very urgent drain blocked immediately,Sewage & Drainage,High
+drain blocked please fix,Sewage & Drainage,Low
+urgent drain blocked please fix,Sewage & Drainage,High
+drain blocked asap,Sewage & Drainage,Low
+urgent drain blocked,Sewage & Drainage,High
+urgent drain blocked,Sewage & Drainage,High
+urgent drain blocked,Sewage & Drainage,High
+drain blocked,Sewage & Drainage,Low
+urgent drain blocked asap,Sewage & Drainage,High
+drain blocked please fix,Sewage & Drainage,Low
+drain blocked immediately,Sewage & Drainage,Low
+drain blocked please fix,Sewage & Drainage,Low
+drain blocked please fix,Sewage & Drainage,Low
+drain blocked immediately,Sewage & Drainage,Low
+very urgent drain blocked immediately,Sewage & Drainage,High
+drain blocked asap,Sewage & Drainage,Low
+urgent drain blocked asap,Sewage & Drainage,High
+drain blocked asap,Sewage & Drainage,Low
+very urgent drain blocked please fix,Sewage & Drainage,High
+drain blocked please fix,Sewage & Drainage,Low
+drain blocked,Sewage & Drainage,Low
+urgent drain blocked asap,Sewage & Drainage,High
+very urgent drain blocked,Sewage & Drainage,High
+very urgent drain blocked asap,Sewage & Drainage,High
+urgent drain blocked,Sewage & Drainage,High
+urgent drain blocked asap,Sewage & Drainage,High
+drain blocked,Sewage & Drainage,Low
+drain blocked please fix,Sewage & Drainage,Low
+drain blocked asap,Sewage & Drainage,Low
+drain blocked asap,Sewage & Drainage,Low
+urgent drain blocked,Sewage & Drainage,High
+urgent drain blocked asap,Sewage & Drainage,High
+drain blocked asap,Sewage & Drainage,Low
+wall crack asap,Civil & Structural,High
+wall crack please fix,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+urgent wall crack please fix,Civil & Structural,High
+wall crack asap,Civil & Structural,High
+wall crack please fix,Civil & Structural,High
+urgent wall crack immediately,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+wall crack asap,Civil & Structural,High
+wall crack,Civil & Structural,High
+urgent wall crack please fix,Civil & Structural,High
+very urgent wall crack please fix,Civil & Structural,High
+wall crack please fix,Civil & Structural,High
+urgent wall crack immediately,Civil & Structural,High
+very urgent wall crack please fix,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+wall crack please fix,Civil & Structural,High
+wall crack asap,Civil & Structural,High
+very urgent wall crack immediately,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+urgent wall crack,Civil & Structural,High
+wall crack,Civil & Structural,High
+urgent wall crack please fix,Civil & Structural,High
+wall crack asap,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+wall crack,Civil & Structural,High
+wall crack immediately,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+wall crack,Civil & Structural,High
+urgent wall crack,Civil & Structural,High
+urgent wall crack asap,Civil & Structural,High
+very urgent wall crack,Civil & Structural,High
+wall crack immediately,Civil & Structural,High
+urgent wall crack,Civil & Structural,High
+urgent broken tiles immediately,Civil & Structural,High
+very urgent broken tiles please fix,Civil & Structural,High
+very urgent broken tiles asap,Civil & Structural,High
+broken tiles asap,Civil & Structural,Low
+broken tiles please fix,Civil & Structural,Low
+broken tiles immediately,Civil & Structural,Low
+broken tiles please fix,Civil & Structural,Low
+broken tiles immediately,Civil & Structural,Low
+broken tiles immediately,Civil & Structural,Low
+urgent broken tiles please fix,Civil & Structural,High
+very urgent broken tiles immediately,Civil & Structural,High
+broken tiles,Civil & Structural,Low
+broken tiles immediately,Civil & Structural,Low
+urgent broken tiles immediately,Civil & Structural,High
+urgent broken tiles asap,Civil & Structural,High
+urgent broken tiles immediately,Civil & Structural,High
+broken tiles please fix,Civil & Structural,Low
+urgent broken tiles please fix,Civil & Structural,High
+broken tiles immediately,Civil & Structural,Low
+urgent broken tiles immediately,Civil & Structural,High
+broken tiles,Civil & Structural,Low
+broken tiles,Civil & Structural,Low
+urgent broken tiles,Civil & Structural,High
+broken tiles,Civil & Structural,Low
+broken tiles immediately,Civil & Structural,Low
+urgent broken tiles asap,Civil & Structural,High
+urgent broken tiles please fix,Civil & Structural,High
+broken tiles please fix,Civil & Structural,Low
+urgent broken tiles,Civil & Structural,High
+very urgent broken tiles asap,Civil & Structural,High
+very urgent broken tiles asap,Civil & Structural,High
+broken tiles,Civil & Structural,Low
+broken tiles asap,Civil & Structural,Low
+broken tiles,Civil & Structural,Low
+very urgent broken tiles immediately,Civil & Structural,High
+urgent garbage not collected,Cleaning & Waste Management,High
+garbage not collected asap,Cleaning & Waste Management,Low
+garbage not collected asap,Cleaning & Waste Management,Low
+very urgent garbage not collected please fix,Cleaning & Waste Management,High
+garbage not collected please fix,Cleaning & Waste Management,Low
+garbage not collected please fix,Cleaning & Waste Management,Low
+garbage not collected immediately,Cleaning & Waste Management,Low
+urgent garbage not collected,Cleaning & Waste Management,High
+urgent garbage not collected immediately,Cleaning & Waste Management,High
+urgent garbage not collected asap,Cleaning & Waste Management,High
+garbage not collected,Cleaning & Waste Management,Low
+garbage not collected asap,Cleaning & Waste Management,Low
+garbage not collected asap,Cleaning & Waste Management,Low
+very urgent garbage not collected asap,Cleaning & Waste Management,High
+urgent garbage not collected asap,Cleaning & Waste Management,High
+garbage not collected,Cleaning & Waste Management,Low
+garbage not collected asap,Cleaning & Waste Management,Low
+garbage not collected please fix,Cleaning & Waste Management,Low
+garbage not collected asap,Cleaning & Waste Management,Low
+urgent garbage not collected please fix,Cleaning & Waste Management,High
+garbage not collected please fix,Cleaning & Waste Management,Low
+garbage not collected immediately,Cleaning & Waste Management,Low
+very urgent garbage not collected,Cleaning & Waste Management,High
+garbage not collected immediately,Cleaning & Waste Management,Low
+very urgent garbage not collected,Cleaning & Waste Management,High
+very urgent garbage not collected immediately,Cleaning & Waste Management,High
+very urgent garbage not collected asap,Cleaning & Waste Management,High
+urgent garbage not collected,Cleaning & Waste Management,High
+garbage not collected immediately,Cleaning & Waste Management,Low
+garbage not collected please fix,Cleaning & Waste Management,Low
+very urgent garbage not collected immediately,Cleaning & Waste Management,High
+urgent garbage not collected immediately,Cleaning & Waste Management,High
+urgent garbage not collected please fix,Cleaning & Waste Management,High
+urgent garbage not collected asap,Cleaning & Waste Management,High
+urgent garbage not collected asap,Cleaning & Waste Management,High
+urgent dirty corridor immediately,Cleaning & Waste Management,High
+dirty corridor,Cleaning & Waste Management,Low
+dirty corridor asap,Cleaning & Waste Management,Low
+dirty corridor please fix,Cleaning & Waste Management,Low
+dirty corridor please fix,Cleaning & Waste Management,Low
+dirty corridor immediately,Cleaning & Waste Management,Low
+very urgent dirty corridor asap,Cleaning & Waste Management,High
+very urgent dirty corridor asap,Cleaning & Waste Management,High
+dirty corridor please fix,Cleaning & Waste Management,Low
+very urgent dirty corridor,Cleaning & Waste Management,High
+very urgent dirty corridor please fix,Cleaning & Waste Management,High
+dirty corridor,Cleaning & Waste Management,Low
+dirty corridor immediately,Cleaning & Waste Management,Low
+dirty corridor immediately,Cleaning & Waste Management,Low
+dirty corridor asap,Cleaning & Waste Management,Low
+dirty corridor please fix,Cleaning & Waste Management,Low
+dirty corridor please fix,Cleaning & Waste Management,Low
+very urgent dirty corridor please fix,Cleaning & Waste Management,High
+dirty corridor,Cleaning & Waste Management,Low
+very urgent dirty corridor asap,Cleaning & Waste Management,High
+dirty corridor please fix,Cleaning & Waste Management,Low
+urgent dirty corridor please fix,Cleaning & Waste Management,High
+dirty corridor immediately,Cleaning & Waste Management,Low
+urgent dirty corridor asap,Cleaning & Waste Management,High
+dirty corridor asap,Cleaning & Waste Management,Low
+urgent dirty corridor please fix,Cleaning & Waste Management,High
+very urgent dirty corridor immediately,Cleaning & Waste Management,High
+dirty corridor asap,Cleaning & Waste Management,Low
+urgent dirty corridor immediately,Cleaning & Waste Management,High
+dirty corridor please fix,Cleaning & Waste Management,Low
+dirty corridor immediately,Cleaning & Waste Management,Low
+dirty corridor please fix,Cleaning & Waste Management,Low
+dirty corridor,Cleaning & Waste Management,Low
+dirty corridor,Cleaning & Waste Management,Low
+urgent dirty corridor asap,Cleaning & Waste Management,High
+car blocking parking,Parking Issues,High
+car blocking parking asap,Parking Issues,High
+urgent car blocking parking please fix,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+very urgent car blocking parking,Parking Issues,High
+very urgent car blocking parking please fix,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+car blocking parking,Parking Issues,High
+car blocking parking asap,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+urgent car blocking parking asap,Parking Issues,High
+very urgent car blocking parking,Parking Issues,High
+very urgent car blocking parking,Parking Issues,High
+very urgent car blocking parking immediately,Parking Issues,High
+car blocking parking,Parking Issues,High
+urgent car blocking parking immediately,Parking Issues,High
+urgent car blocking parking immediately,Parking Issues,High
+urgent car blocking parking immediately,Parking Issues,High
+urgent car blocking parking immediately,Parking Issues,High
+urgent car blocking parking asap,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+very urgent car blocking parking immediately,Parking Issues,High
+very urgent car blocking parking please fix,Parking Issues,High
+car blocking parking please fix,Parking Issues,High
+very urgent car blocking parking please fix,Parking Issues,High
+urgent car blocking parking please fix,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+car blocking parking asap,Parking Issues,High
+very urgent car blocking parking please fix,Parking Issues,High
+car blocking parking asap,Parking Issues,High
+urgent car blocking parking asap,Parking Issues,High
+car blocking parking asap,Parking Issues,High
+car blocking parking please fix,Parking Issues,High
+car blocking parking immediately,Parking Issues,High
+wrong parking asap,Parking Issues,Low
+wrong parking please fix,Parking Issues,Low
+wrong parking,Parking Issues,Low
+wrong parking immediately,Parking Issues,Low
+very urgent wrong parking please fix,Parking Issues,High
+wrong parking,Parking Issues,Low
+very urgent wrong parking asap,Parking Issues,High
+wrong parking,Parking Issues,Low
+very urgent wrong parking,Parking Issues,High
+very urgent wrong parking please fix,Parking Issues,High
+urgent wrong parking please fix,Parking Issues,High
+very urgent wrong parking,Parking Issues,High
+very urgent wrong parking asap,Parking Issues,High
+wrong parking please fix,Parking Issues,Low
+urgent wrong parking please fix,Parking Issues,High
+wrong parking please fix,Parking Issues,Low
+wrong parking asap,Parking Issues,Low
+wrong parking asap,Parking Issues,Low
+very urgent wrong parking immediately,Parking Issues,High
+very urgent wrong parking,Parking Issues,High
+very urgent wrong parking,Parking Issues,High
+wrong parking please fix,Parking Issues,Low
+wrong parking,Parking Issues,Low
+wrong parking immediately,Parking Issues,Low
+very urgent wrong parking asap,Parking Issues,High
+very urgent wrong parking immediately,Parking Issues,High
+wrong parking immediately,Parking Issues,Low
+urgent wrong parking asap,Parking Issues,High
+urgent wrong parking please fix,Parking Issues,High
+wrong parking asap,Parking Issues,Low
+wrong parking please fix,Parking Issues,Low
+wrong parking please fix,Parking Issues,Low
+urgent wrong parking asap,Parking Issues,High
+urgent wrong parking immediately,Parking Issues,High
+wrong parking please fix,Parking Issues,Low
+lift not working please fix,Lift / Elevator,High
+very urgent lift not working please fix,Lift / Elevator,High
+very urgent lift not working immediately,Lift / Elevator,High
+lift not working,Lift / Elevator,High
+very urgent lift not working asap,Lift / Elevator,High
+lift not working,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+lift not working immediately,Lift / Elevator,High
+very urgent lift not working immediately,Lift / Elevator,High
+very urgent lift not working asap,Lift / Elevator,High
+very urgent lift not working asap,Lift / Elevator,High
+urgent lift not working please fix,Lift / Elevator,High
+lift not working asap,Lift / Elevator,High
+lift not working immediately,Lift / Elevator,High
+very urgent lift not working please fix,Lift / Elevator,High
+lift not working please fix,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+urgent lift not working,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+urgent lift not working,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+lift not working please fix,Lift / Elevator,High
+urgent lift not working please fix,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+very urgent lift not working asap,Lift / Elevator,High
+lift not working,Lift / Elevator,High
+urgent lift not working,Lift / Elevator,High
+lift not working,Lift / Elevator,High
+lift not working immediately,Lift / Elevator,High
+urgent lift not working immediately,Lift / Elevator,High
+very urgent lift not working,Lift / Elevator,High
+very urgent lift not working,Lift / Elevator,High
+lift not working immediately,Lift / Elevator,High
+urgent lift not working please fix,Lift / Elevator,High
+urgent lift stuck immediately,Lift / Elevator,High
+very urgent lift stuck please fix,Lift / Elevator,High
+lift stuck asap,Lift / Elevator,High
+lift stuck please fix,Lift / Elevator,High
+lift stuck immediately,Lift / Elevator,High
+very urgent lift stuck asap,Lift / Elevator,High
+urgent lift stuck,Lift / Elevator,High
+lift stuck asap,Lift / Elevator,High
+urgent lift stuck asap,Lift / Elevator,High
+urgent lift stuck,Lift / Elevator,High
+very urgent lift stuck immediately,Lift / Elevator,High
+urgent lift stuck please fix,Lift / Elevator,High
+lift stuck asap,Lift / Elevator,High
+lift stuck,Lift / Elevator,High
+lift stuck,Lift / Elevator,High
+very urgent lift stuck please fix,Lift / Elevator,High
+lift stuck immediately,Lift / Elevator,High
+urgent lift stuck immediately,Lift / Elevator,High
+very urgent lift stuck asap,Lift / Elevator,High
+lift stuck asap,Lift / Elevator,High
+lift stuck please fix,Lift / Elevator,High
+lift stuck please fix,Lift / Elevator,High
+lift stuck,Lift / Elevator,High
+lift stuck please fix,Lift / Elevator,High
+very urgent lift stuck asap,Lift / Elevator,High
+very urgent lift stuck asap,Lift / Elevator,High
+lift stuck asap,Lift / Elevator,High
+lift stuck please fix,Lift / Elevator,High
+urgent lift stuck asap,Lift / Elevator,High
+very urgent lift stuck immediately,Lift / Elevator,High
+very urgent lift stuck please fix,Lift / Elevator,High
+lift stuck immediately,Lift / Elevator,High
+very urgent lift stuck immediately,Lift / Elevator,High
+urgent lift stuck,Lift / Elevator,High
+urgent lift stuck immediately,Lift / Elevator,High
+very urgent pool not clean immediately,Amenities,High
+pool not clean,Amenities,Low
+pool not clean asap,Amenities,Low
+urgent pool not clean please fix,Amenities,High
+very urgent pool not clean asap,Amenities,High
+pool not clean immediately,Amenities,Low
+urgent pool not clean please fix,Amenities,High
+urgent pool not clean immediately,Amenities,High
+pool not clean immediately,Amenities,Low
+urgent pool not clean immediately,Amenities,High
+pool not clean immediately,Amenities,Low
+very urgent pool not clean immediately,Amenities,High
+pool not clean asap,Amenities,Low
+urgent pool not clean please fix,Amenities,High
+pool not clean,Amenities,Low
+pool not clean,Amenities,Low
+very urgent pool not clean asap,Amenities,High
+pool not clean please fix,Amenities,Low
+pool not clean immediately,Amenities,Low
+urgent pool not clean immediately,Amenities,High
+very urgent pool not clean asap,Amenities,High
+pool not clean,Amenities,Low
+urgent pool not clean,Amenities,High
+urgent pool not clean,Amenities,High
+very urgent pool not clean,Amenities,High
+pool not clean,Amenities,Low
+very urgent pool not clean,Amenities,High
+pool not clean please fix,Amenities,Low
+very urgent pool not clean,Amenities,High
+very urgent pool not clean,Amenities,High
+pool not clean please fix,Amenities,Low
+pool not clean immediately,Amenities,Low
+pool not clean immediately,Amenities,Low
+pool not clean please fix,Amenities,Low
+pool not clean asap,Amenities,Low
+very urgent gym equipment broken immediately,Amenities,High
+very urgent gym equipment broken please fix,Amenities,High
+very urgent gym equipment broken immediately,Amenities,High
+urgent gym equipment broken please fix,Amenities,High
+urgent gym equipment broken asap,Amenities,High
+gym equipment broken,Amenities,Low
+gym equipment broken asap,Amenities,Low
+gym equipment broken,Amenities,Low
+very urgent gym equipment broken please fix,Amenities,High
+very urgent gym equipment broken please fix,Amenities,High
+urgent gym equipment broken asap,Amenities,High
+gym equipment broken asap,Amenities,Low
+gym equipment broken asap,Amenities,Low
+urgent gym equipment broken please fix,Amenities,High
+gym equipment broken immediately,Amenities,Low
+urgent gym equipment broken asap,Amenities,High
+gym equipment broken asap,Amenities,Low
+gym equipment broken,Amenities,Low
+gym equipment broken immediately,Amenities,Low
+very urgent gym equipment broken immediately,Amenities,High
+very urgent gym equipment broken asap,Amenities,High
+urgent gym equipment broken asap,Amenities,High
+gym equipment broken,Amenities,Low
+gym equipment broken please fix,Amenities,Low
+very urgent gym equipment broken please fix,Amenities,High
+very urgent gym equipment broken,Amenities,High
+gym equipment broken immediately,Amenities,Low
+gym equipment broken please fix,Amenities,Low
+urgent gym equipment broken,Amenities,High
+gym equipment broken asap,Amenities,Low
+gym equipment broken please fix,Amenities,Low
+urgent gym equipment broken immediately,Amenities,High
+very urgent gym equipment broken,Amenities,High
+urgent gym equipment broken immediately,Amenities,High
+urgent gym equipment broken,Amenities,High
+urgent noise complaint please fix,Other / General,High
+urgent noise complaint immediately,Other / General,High
+noise complaint immediately,Other / General,Low
+urgent noise complaint immediately,Other / General,High
+noise complaint asap,Other / General,Low
+very urgent noise complaint,Other / General,High
+very urgent noise complaint please fix,Other / General,High
+urgent noise complaint asap,Other / General,High
+noise complaint immediately,Other / General,Low
+noise complaint asap,Other / General,Low
+urgent noise complaint asap,Other / General,High
+noise complaint immediately,Other / General,Low
+noise complaint please fix,Other / General,Low
+noise complaint asap,Other / General,Low
+noise complaint,Other / General,Low
+noise complaint,Other / General,Low
+noise complaint immediately,Other / General,Low
+urgent noise complaint,Other / General,High
+urgent noise complaint,Other / General,High
+noise complaint please fix,Other / General,Low
+noise complaint please fix,Other / General,Low
+urgent noise complaint please fix,Other / General,High
+very urgent noise complaint please fix,Other / General,High
+noise complaint please fix,Other / General,Low
+noise complaint immediately,Other / General,Low
+urgent noise complaint please fix,Other / General,High
+noise complaint immediately,Other / General,Low
+urgent noise complaint,Other / General,High
+noise complaint,Other / General,Low
+noise complaint asap,Other / General,Low
+noise complaint asap,Other / General,Low
+noise complaint,Other / General,Low
+noise complaint,Other / General,Low
+noise complaint asap,Other / General,Low
+very urgent noise complaint asap,Other / General,High
