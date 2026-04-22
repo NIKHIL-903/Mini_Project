@@ -9,6 +9,7 @@ const Navbar = () => {
   const navigate = useNavigate();
   const { logout, user } = useAuth();
   const isResident = user?.role === USER_ROLES.RESIDENT;
+  const isAdmin = user?.role === USER_ROLES.ADMIN;
 
   const isActive = (path) => {
     return location.pathname === path ? 'active' : '';
@@ -26,6 +27,13 @@ const Navbar = () => {
             <Link to="/complaints/new" className={isActive('/complaints/new')}>Complaints</Link>
             <Link to="/profile/me" className={isActive('/profile/me')}>Profile</Link>
             <Link to="/requests" className={isActive('/requests')}>Requests</Link>
+            <Link to="/chatbot" className={isActive('/chatbot')}>Chatbot</Link>
+          </>
+        ) : null}
+        {isAdmin ? (
+          <>
+            <Link to="/chatbot" className={isActive('/chatbot')}>Chatbot</Link>
+            <Link to="/chatbot/setup" className={isActive('/chatbot/setup')}>Setup Chatbot</Link>
           </>
         ) : null}
       </div>

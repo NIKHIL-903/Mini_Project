@@ -19,6 +19,7 @@ const Auth = () => {
   const [orgCodeError, setOrgCodeError] = useState('');
   const [isCheckingOrg, setIsCheckingOrg] = useState(false);
   const [staffForm, setStaffForm] = useState({
+    userId: '',
     name: '',
     email: '',
     password: '',
@@ -33,7 +34,7 @@ const Auth = () => {
   const handleLogin = async (e) => {
     e.preventDefault();
     try {
-      await login({ email: identifier, password, role: selectedRole });
+      await login({ identifier, password, role: selectedRole });
       navigate('/dashboard');
     } catch (err) {
       console.error(err);
@@ -69,6 +70,7 @@ const Auth = () => {
     event.preventDefault();
 
     const formData = new FormData();
+    formData.append('userId', staffForm.userId);
     formData.append('name', staffForm.name);
     formData.append('email', staffForm.email);
     formData.append('password', staffForm.password);
@@ -135,7 +137,7 @@ const Auth = () => {
               <input 
                 className="input-field" 
                 type="text" 
-                placeholder="Email" 
+                placeholder="Email or User ID" 
                 style={{ padding: '0.8rem' }}
                 value={identifier}
                 onChange={(e) => setIdentifier(e.target.value)}
@@ -181,6 +183,14 @@ const Auth = () => {
                 </>
               ) : (
                 <>
+                  <input
+                    className="input-field"
+                    type="text"
+                    placeholder="User ID"
+                    value={staffForm.userId}
+                    onChange={(e) => setStaffForm((current) => ({ ...current, userId: e.target.value }))}
+                    required
+                  />
                   <input
                     className="input-field"
                     type="text"

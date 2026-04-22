@@ -87,11 +87,11 @@ const registerUser = asyncHandler(async (req, res) => {
     }
 
     // Validate required fields
-    if (!name || !email || !password || !orgCode) {
+    if (!name || !email || !password || !orgCode || !userId) {
         throw new ApiError(400, "All required fields must be provided");
     }
 
-    if (isResident && (!userId || !doorNo || !floor || !block || !bio || !occupation)) {
+    if (isResident && (!doorNo || !floor || !block || !bio || !occupation)) {
         throw new ApiError(400, 'Residents must complete the full registration form');
     }
 
@@ -116,11 +116,10 @@ const registerUser = asyncHandler(async (req, res) => {
         throw new ApiError(409, "User with email already exists");
     }
 
-    if (userId) {
-        const existedUserByUserId = await User.findOne({ userId });
-        if (existedUserByUserId) {
-            throw new ApiError(409, "User with userId already exists");
-        }
+    const normalizedUserId = String(userId).trim().toLowerCase();
+    const existedUserByUserId = await User.findOne({ userId: normalizedUserId });
+    if (existedUserByUserId) {
+        throw new ApiError(409, "User with userId already exists");
     }
 
     // Handle profile image upload (optional)
@@ -134,24 +133,29 @@ const registerUser = asyncHandler(async (req, res) => {
     }
 
     // Create new user
-    const user = await User.create({
+    const userPayload = {
         name,
         email,
         password,
-        userId: isResident ? userId : undefined,
+        userId: normalizedUserId,
         role: normalizedRole,
         orgCode,
-        doorNo: isResident ? doorNo : undefined,
-        block: isResident ? block : undefined,
-        bio: isResident ? bio : undefined,
         achievements,
-        floor: isResident ? floor : undefined,
-        occupation: isResident ? occupation : undefined,
         domains: isResident ? domains_parsed : [],
         openToMentor: isResident ? isOpenToMentor : false,
         mentorDomains: isResident ? mentorDomains_parsed : [],
         profileImage: profileImage
-    });
+    };
+
+    if (isResident) {
+        userPayload.doorNo = doorNo;
+        userPayload.block = block;
+        userPayload.bio = bio;
+        userPayload.floor = floor;
+        userPayload.occupation = occupation;
+    }
+
+    const user = await User.create(userPayload);
 
     if (sanitizedVehicles.length > 0) {
         try {
@@ -197,14 +201,20 @@ const registerUser = asyncHandler(async (req, res) => {
  * Login user and return tokens
  */
 const loginUser = asyncHandler(async (req, res) => {
-    const { email, password, role } = req.body;
+    const { identifier, email, userId, password, role } = req.body;
+    const loginIdentifier = String(identifier || email || userId || '').trim().toLowerCase();
 
-    if (!email || !password) {
-        throw new ApiError(400, "Email and password are required");
+    if (!loginIdentifier || !password) {
+        throw new ApiError(400, "Username or email and password are required");
     }
 
-    // Find user by email
-    const user = await User.findOne({ email });
+    // Find user by email or userId
+    const user = await User.findOne({
+        $or: [
+            { email: loginIdentifier },
+            { userId: loginIdentifier }
+        ]
+    });
 
     if (!user) {
         throw new ApiError(404, "User does not exist");

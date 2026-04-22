@@ -12,6 +12,8 @@ import Requests from './pages/Requests';
 import Message from './pages/Message';
 import UpdateProfile from './pages/UpdateProfile';
 import ComplaintPage from './pages/ComplaintPage';
+import ChatbotPage from './pages/ChatbotPage';
+import ChatbotSetupPage from './pages/ChatbotSetupPage';
 import { USER_ROLES } from './constants/roles';
 
 const AppContent = () => {
@@ -31,6 +33,10 @@ const AppContent = () => {
           
           <Route element={<ProtectedRoute />}>
             <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/chatbot" element={<ChatbotPage />} />
+            <Route element={<ProtectedRoute allowedRoles={[USER_ROLES.ADMIN]} />}>
+              <Route path="/chatbot/setup" element={<ChatbotSetupPage />} />
+            </Route>
             <Route element={<ProtectedRoute allowedRoles={[USER_ROLES.RESIDENT]} />}>
               <Route path="/complaints/new" element={<ComplaintPage />} />
               <Route path="/profile/:id" element={<Profile />} />

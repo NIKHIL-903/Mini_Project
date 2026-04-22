@@ -2,6 +2,7 @@ import multer from 'multer';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { ApiError } from '../utils/ApiError.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -30,6 +31,32 @@ const storage = multer.diskStorage({
     }
 });
 
-export const upload = multer({ 
-    storage, 
+const allowedDocumentTypes = new Set([
+    'application/pdf',
+    'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    'text/plain'
+]);
+
+export const upload = multer({
+    storage
+});
+
+export const documentUpload = multer({
+    storage,
+    limits: {
+        fileSize: 10 * 1024 * 1024
+    },
+    fileFilter: function (req, file, cb) {
+        const extension = path.extname(file.originalname || '').toLowerCase();
+
+        if (
+            ['.pdf', '.docx', '.txt'].includes(extension) ||
+            allowedDocumentTypes.has(file.mimetype)
+        ) {
+            cb(null, true);
+            return;
+        }
+
+        cb(new ApiError(400, 'Only PDF, DOCX, and TXT files are supported'));
+    }
 });

@@ -63,4 +63,12 @@ export const previewVehicleComplaint = (data) => api.post('/complaints/vehicle/p
 export const confirmVehicleComplaint = (previewToken) =>
   api.post('/complaints/vehicle/confirm', { preview_token: previewToken });
 
+// Chatbot
+export const getChatbotSetup = () => api.get('/chatbot/setup');
+export const validateChatbotJson = (json) => api.post('/chatbot/validate', { json });
+export const saveChatbotConfig = (json) => api.put('/chatbot/config', { json });
+export const getChatbotConfig = () => api.get('/chatbot/config');
+export const getChatbotHistory = () => api.get('/chatbot/chat');
+export const sendChatbotMessage = (message) => api.post('/chatbot/chat', { message });
+
 export default api;

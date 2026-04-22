@@ -10,6 +10,9 @@ import discoverRouter from "./routes/discover.routes.js";
 import connectionRouter from "./routes/connection.routes.js";
 import messageRouter from "./routes/message.routes.js";
 import complaintRouter from "./routes/complaint.routes.js";
+import chatbotRouter from "./routes/chatbot.routes.js";
+import adminRouter from "./routes/admin.routes.js";
+import chatRouter from "./routes/chat.routes.js";
 
 // Import Middleware
 import { errorHandler } from "./middleware/error.middleware.js";
@@ -25,8 +28,8 @@ app.use(cors({
     credentials: true
 }));
 
-app.use(express.json({ limit: "16kb" }));
-app.use(express.urlencoded({ extended: true, limit: "16kb" }));
+app.use(express.json({ limit: "2mb" }));
+app.use(express.urlencoded({ extended: true, limit: "2mb" }));
 app.use(express.static("public"));
 app.use(cookieParser());
 
@@ -56,6 +59,9 @@ app.use("/api/v1/connections", connectionRouter);
 app.use("/api/v1/messages", messageRouter);
 app.use("/api/v1/complaints", complaintRouter);
 app.use("/api/v1/complaint", complaintRouter);
+app.use("/api/v1/chatbot", chatbotRouter);
+app.use("/api/v1/admin", adminRouter);
+app.use("/api/v1/chat", chatRouter);
 
 
 // 404 Handler
